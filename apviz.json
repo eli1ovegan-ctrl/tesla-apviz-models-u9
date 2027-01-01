@@ -4,10 +4,10 @@
   {
    "id": "u9red",
    "name": "仰望 U9 红色",
-   "version": "1.3",
+   "version": "1.8",
    "author": "gan",
    "description": "红色仰望 U9（Model Y 适配）。开门/开盖/车窗同步，刹车灯/转向/日行/倒车/雾灯信号同步，车轮转向滚动联动。",
-   "changes": "原厂模型几何删除（实例缩小/空网格/空车轮刹车场景，保留节点结构防脚本崩溃），只显示U9。",
+   "changes": "v18: surface smoothing (geometry-recomputed smooth normals <50deg, outer-skin subdivision x3 faces, compact prims)",
    "requires": {
     "cars": [
      "MODEL_Y"
@@ -28,62 +28,62 @@
     {
      "path": ".import/Body.glb-550f804e46c2e9a5b359c1d60067d161.md5",
      "size": 91,
-     "sha256": "37fdd27b351b7a381475dc6c2641ca3579b0b3090b41e6788a85056fc724867b"
+     "sha256": "5827803ddf2be62e0cbaa1c877a20fd4af1d17bb96ebf259461060961f550c9d"
     },
     {
      "path": ".import/Body.glb-550f804e46c2e9a5b359c1d60067d161.scn",
-     "size": 2070121,
-     "sha256": "7edd30fc92e02cddf234321ec3b3649baaed8f6bcbab1cfc2111046c92108b0f"
+     "size": 6010283,
+     "sha256": "05997c32d457f7166b55722ba88615f9de71dcee558d5ec7d1bec802878f9e34"
     },
     {
      "path": ".import/Door_LF.glb-0d3825cc3b9a8ad0ceda7b2ef92b9c5e.md5",
      "size": 91,
-     "sha256": "cfd188fe3f052835d1b02e58c7e60ef597fb64b7d5e88031488c1f04ff3cc9af"
+     "sha256": "2f6e2113767c86a124cd4dcdd57d0641369c8c1e1e140ed1daa47ea1c93244d2"
     },
     {
      "path": ".import/Door_LF.glb-0d3825cc3b9a8ad0ceda7b2ef92b9c5e.scn",
-     "size": 113152,
-     "sha256": "6f1e9a7e07a9f108c68fe9f5d19158113f5e356d6ee5fcbb95effbd4e19c35bd"
+     "size": 331506,
+     "sha256": "215759f87822a419e141a10f6d7e17523e577463dcbda31e66e7a0d76ee2ac1c"
     },
     {
      "path": ".import/Door_LR.glb-8ed7ab04906b68beb9150b8813676aee.md5",
      "size": 91,
-     "sha256": "4744e9fea3d90e72117673561785346397e8ed357f69bd7ca624343aa93d7910"
+     "sha256": "87b60216534555b176328362c7a787f777bca9426a4d9b824840bb1635f9875e"
     },
     {
      "path": ".import/Door_LR.glb-8ed7ab04906b68beb9150b8813676aee.scn",
-     "size": 93720,
-     "sha256": "9cce0a4a7144ff5ea520a021bac2f16d30a4ac2f2b89cc92c4c209fcd764fa5e"
+     "size": 431964,
+     "sha256": "f0172621e9fba3f31616b70c4f4dbbbb31f5656acc3211c90a7b276054ed6435"
     },
     {
      "path": ".import/Door_RF.glb-9f5f51e633d9b920e947858ab9aa88d2.md5",
      "size": 91,
-     "sha256": "167c58364455a5e1287b715cf191901db8d6e1fece9207c3fc83fccff86b3350"
+     "sha256": "516bd7eb373d6a5ef10a40231e16ec0e5d501027d8a5b8bb30daf1ca42e0fbcd"
     },
     {
      "path": ".import/Door_RF.glb-9f5f51e633d9b920e947858ab9aa88d2.scn",
-     "size": 113176,
-     "sha256": "192cd4f8617f09140f32ba455f0361d0258aff6aeede07dd7192cd5bf89940a9"
+     "size": 331434,
+     "sha256": "c5ea871ce1d3100d3b4c397d7c72eb0d970dad58aefebf5384f75c0062772085"
     },
     {
      "path": ".import/Door_RR.glb-51fc4e1bcf5345235ab2fab01bd4c6eb.md5",
      "size": 91,
-     "sha256": "3961e6e54ab636369d46ad3311bc7256c5d5da7c463f99d4c456cb8030a4f196"
+     "sha256": "0a7572a016443c259020aef1b5cb59da3a7c13c665487c7f2701bb423468cc3a"
     },
     {
      "path": ".import/Door_RR.glb-51fc4e1bcf5345235ab2fab01bd4c6eb.scn",
-     "size": 94772,
-     "sha256": "05aa645920e20b4d04f722bf467349bcce4fc461683562d5fbd7fd8cebe5e71c"
+     "size": 435276,
+     "sha256": "8d559cee9a6aeebe5d9e68997b9fd10366864eacbaf9f149f10201d6f3a304d7"
     },
     {
      "path": ".import/Hood.glb-900594f0439f0b17238ec9b2f39818b4.md5",
      "size": 91,
-     "sha256": "ff947e34a5b4fc2d015654443ebefc1467c6776c24a1e7e7c34c3410306153d4"
+     "sha256": "bdb53f9982f8fcbf87373656cabd0f6f90815f8d8cd09da8c08cbb603fa09100"
     },
     {
      "path": ".import/Hood.glb-900594f0439f0b17238ec9b2f39818b4.scn",
-     "size": 150650,
-     "sha256": "7f95689703a4b3df6a3722b664f97f16e84e3e56ea8ffb8f96086960e665585a"
+     "size": 486019,
+     "sha256": "dcd644195f06e751417d3b8d1d3a2e9f4750435c1a1101e8390876d7a3063233"
     },
     {
      "path": ".import/Lamp_Brake_C.glb-9a909ddec9a89fa758bdcc984901856f.md5",
@@ -208,97 +208,97 @@
     {
      "path": ".import/Trunk.glb-a227482de58e7e2a9c5a986eab3ad338.md5",
      "size": 91,
-     "sha256": "7e9ff0ccc691cd0ca640d81cfded02a78708fa911f8765604b2521d1a9cb03d1"
+     "sha256": "5cbe43418ff0ef8c0520e9a8fb768b5ba4d2e2f46c3fe8dd5dfa3e077b58fdf2"
     },
     {
      "path": ".import/Trunk.glb-a227482de58e7e2a9c5a986eab3ad338.scn",
-     "size": 380161,
-     "sha256": "a2c843f4298fccb0ba1042a2a610bb3c12864d0376abd8250465fa2846c8d123"
+     "size": 1132452,
+     "sha256": "1253cb02d0f47df461ca3b71be78e3abbe95669794531d8a4aa0ede67b345be3"
     },
     {
      "path": ".import/Wheel_LF.glb-8c51b98a35477dcda7874f474b2e8cb1.md5",
      "size": 91,
-     "sha256": "66298f4ec1ad1b98e304c8cb0bbcbd1e9ea0463061935a4c48a145bf0240cc02"
+     "sha256": "6e8706d18ca0103be48b70500c66f672083c2d2379089a950026af8534c347ed"
     },
     {
      "path": ".import/Wheel_LF.glb-8c51b98a35477dcda7874f474b2e8cb1.scn",
-     "size": 266897,
-     "sha256": "fb8513df65536ecd270cf7e807706f81ac54e13aaa87a66e4d24500221a97fc2"
+     "size": 296094,
+     "sha256": "b0edec92189ea5cd41568833067a988f4844cd459bd971fc23ef1c5c33ac542f"
     },
     {
      "path": ".import/Wheel_LR.glb-b7786929d9b5ff98dfa92bbe4416b0a2.md5",
      "size": 91,
-     "sha256": "1acd6bc910078afdaca083ffc1f2bcf1dbd36e1cee1ab6800d3dab41d7bcaf36"
+     "sha256": "cd1a393ba6fcbd0a2bbd689929f660b57a20c2500d0af8aff5619524137ca0a6"
     },
     {
      "path": ".import/Wheel_LR.glb-b7786929d9b5ff98dfa92bbe4416b0a2.scn",
-     "size": 275241,
-     "sha256": "44a7ba82e17ff8b0692b6422f95de2acc05c5e895a66e3df63c2d575ce8164c4"
+     "size": 304438,
+     "sha256": "1484193cfb3f1edd716e3db1017a4b2f78594011670ccfa43e52d873e9dd89ec"
     },
     {
      "path": ".import/Wheel_RF.glb-1348a49efc8e56eb8573d8fba417745c.md5",
      "size": 91,
-     "sha256": "46486aa12b1263f16aa52e097f25e51b55bc3d929d91a3b234a06957f438500f"
+     "sha256": "e81bc0d2b0a29dded41ca17894879c20356d64e99a3efcdd9a0780d9f384c50c"
     },
     {
      "path": ".import/Wheel_RF.glb-1348a49efc8e56eb8573d8fba417745c.scn",
-     "size": 266801,
-     "sha256": "296b0af86ede7c26e122874a8f54632a92dec6ad635194debb181779020f0b47"
+     "size": 295998,
+     "sha256": "7bdc4d8e9332cf31b3e9385a6d5baa29b53f9006f8fa10d2de8f721482cbb61e"
     },
     {
      "path": ".import/Wheel_RR.glb-57b2e6cc9a205f56d665c9536432328c.md5",
      "size": 91,
-     "sha256": "ab4b46d24e2e6ae35343f092b7b91532ba04386752d5432e63a6f5a30d2f8218"
+     "sha256": "8d3be82a06e69ef179fa6ed2cfcbc8287c56d5461d769166a42bbaef61bf08dc"
     },
     {
      "path": ".import/Wheel_RR.glb-57b2e6cc9a205f56d665c9536432328c.scn",
-     "size": 274953,
-     "sha256": "d20ad621820fa79c5bdd0b2676d3b15844e70995e1f4f0ce32aa4be489fd9e20"
+     "size": 304154,
+     "sha256": "312335bf7d6af391a4db1344a9fcc6d7cf169482758f2916206f3ba459c2a61b"
     },
     {
      "path": ".import/Window_LF.glb-a45e7968f7eecb89c55333e5bb397cd5.md5",
      "size": 91,
-     "sha256": "5930fc0291755e0a517a9e277ecf28cca8759cc1f1be85a24e6117f9f095709b"
+     "sha256": "db5115bab77ca655ac5c2adc9da7254e4ac47695c7abe0d6854f931a856744da"
     },
     {
      "path": ".import/Window_LF.glb-a45e7968f7eecb89c55333e5bb397cd5.scn",
-     "size": 8263,
-     "sha256": "28cd15d871a026a8153f666ccf74e5cb322b2290b4a183c8026a16ffe0c972a9"
+     "size": 30807,
+     "sha256": "ee38ef5539af2562a6882bd17282dca43c8592072a6ec67b1b6ca047ead78679"
     },
     {
      "path": ".import/Window_LR.glb-fd60af438cea6f3efc75d6bb21399459.md5",
      "size": 91,
-     "sha256": "b0e5c7040c658a69774ed399ccc9c0a009f7fd2d60164d1022f55fa9e905abc9"
+     "sha256": "241ca790f0fd28888ff02892f2daeed173bf954f09095db996eaa4edcc319009"
     },
     {
      "path": ".import/Window_LR.glb-fd60af438cea6f3efc75d6bb21399459.scn",
-     "size": 2491,
-     "sha256": "aec88589b0a4819d3c966d943e25dbe3e36e29b95b7f8d7ea7c1111ee31b880c"
+     "size": 8599,
+     "sha256": "26d1f1c4c2a512cbc805ec3643da300ccf19bb5719512e688599526def55f9b9"
     },
     {
      "path": ".import/Window_RF.glb-303099fb71bcfc4dbe6ee0815252a750.md5",
      "size": 91,
-     "sha256": "717758d744b2d70ecaa0b61e81b74dfa8eda953a69386f3514dbdd54cbd968e2"
+     "sha256": "243e21ab03bbe148aac4d6ac3c1d5bd76f98590f843d18507e90a76e3a59e128"
     },
     {
      "path": ".import/Window_RF.glb-303099fb71bcfc4dbe6ee0815252a750.scn",
-     "size": 8263,
-     "sha256": "38d4ef888edc0c98f06019f5b95dae017bc42e871db1d912474dbb3016ff3705"
+     "size": 30807,
+     "sha256": "ae1bffc6b4b0a0abf6127fe6d5fbe431eb171439b788b5674b24f5e7072fac99"
     },
     {
      "path": ".import/Window_RR.glb-5a442092267ae5dd5517f17fdae8efec.md5",
      "size": 91,
-     "sha256": "20f4ff3e7e22f9baaf36c4e4279dc1f1b198115b35c2c0e1906fac370dfc9543"
+     "sha256": "bfe666d051fc2eb8207704f5ec1970ae02483d266266ecd2ffb23f462f758e22"
     },
     {
      "path": ".import/Window_RR.glb-5a442092267ae5dd5517f17fdae8efec.scn",
-     "size": 2491,
-     "sha256": "c7fe9228c20091aa420311d8b68b565f65f085932ef44ab5d2f70fb1b2aed10e"
+     "size": 8599,
+     "sha256": "973a8f6e2fcd5f43c6651bb3e0e38a28ab27461242bf714838b680c43f68fab3"
     },
     {
      "path": "Ego/U9/Body.glb",
-     "size": 2882852,
-     "sha256": "1205cfa0c9fee43da95500337d8ace1d8425bc9230e571d30a7fa02a94295767"
+     "size": 6352092,
+     "sha256": "d20d2509d8d7544c2a27bebb510d4ca65b30176c10ff44014b0b0629eb04e028"
     },
     {
      "path": "Ego/U9/Body.glb.import",
@@ -318,7 +318,7 @@
     {
      "path": "Ego/U9/Carpaint.material",
      "size": 1625,
-     "sha256": "89afbd05f85f67cf439917af7ffb556683071c0c3317da7efd5f2275610333c9"
+     "sha256": "3cc618d0bb3d89482e3fdff0454a23b8c629706079709f93ad543e5039d9e346"
     },
     {
      "path": "Ego/U9/Chassis.material",
@@ -328,12 +328,12 @@
     {
      "path": "Ego/U9/Details.material",
      "size": 788404,
-     "sha256": "ce094507e7acd881bdcc983ab3fb79ba9f9bbb0f87e6da0fba2136e3d6f1a3d3"
+     "sha256": "4f955dc9c97cdf8cbbcfb60539d7e9244c7a470fa9fb759d59dbb39c2bd89eff"
     },
     {
      "path": "Ego/U9/Door_LF.glb",
-     "size": 316244,
-     "sha256": "b088d9e68542127a2f609c6655c4ef1a401113d332bbcfd3edfc1b5ba64b1f5e"
+     "size": 646384,
+     "sha256": "86e85a4cd6ee0659ce99dd5c63cc99f81def0b02083c5a438c12d6a39d241375"
     },
     {
      "path": "Ego/U9/Door_LF.glb.import",
@@ -342,8 +342,8 @@
     },
     {
      "path": "Ego/U9/Door_LR.glb",
-     "size": 287860,
-     "sha256": "b1bb516e2085dc0584499321224dc7469d95a8e77d0a351915deb8f78e6c04b1"
+     "size": 798468,
+     "sha256": "428d66677a3587f9005b9b8f1ca23c5037d614d0ccae008223a678fe95cf5804"
     },
     {
      "path": "Ego/U9/Door_LR.glb.import",
@@ -352,8 +352,8 @@
     },
     {
      "path": "Ego/U9/Door_RF.glb",
-     "size": 316272,
-     "sha256": "0ec952c6c4910cd35b44e4d164620ffd5bb3458e8ec160d80d739ffc75a55fea"
+     "size": 646236,
+     "sha256": "da98e9fccea514fcaf08ea1d9d47c8ee8d0460cf420eecbf6828a4561cbc98f6"
     },
     {
      "path": "Ego/U9/Door_RF.glb.import",
@@ -362,8 +362,8 @@
     },
     {
      "path": "Ego/U9/Door_RR.glb",
-     "size": 289296,
-     "sha256": "310ae48d6845d346a843b541fc6f69c03e7973271de46a82591bb1459bc4bb91"
+     "size": 803152,
+     "sha256": "767acb66e891a91025bbbe9211b9f1d6f028a49dcb40474366ea842afa4b316b"
     },
     {
      "path": "Ego/U9/Door_RR.glb.import",
@@ -382,8 +382,8 @@
     },
     {
      "path": "Ego/U9/Hood.glb",
-     "size": 363244,
-     "sha256": "a6a1dd5112e9902ce9383963e0d29d18958e60bcb2a3f403dc48458d175f0d22"
+     "size": 862792,
+     "sha256": "1cb5920bc07ef60d1cf0229c786d3cd99e4fe34a40de76d9eabb95ca74c0fccb"
     },
     {
      "path": "Ego/U9/Hood.glb.import",
@@ -598,12 +598,12 @@
     {
      "path": "Ego/U9/Tire.material",
      "size": 198574,
-     "sha256": "fdc311d7d79e3e481c5436ee206b59dac42c1d89e4ef2e11a0edaa00a066d7d0"
+     "sha256": "cb1515c672f3534f84afce563076de8beb49a19bd4bd43e30187ee186bd6cb41"
     },
     {
      "path": "Ego/U9/Trunk.glb",
-     "size": 1437796,
-     "sha256": "cb0aed2863e4e904500089a22cffa6d55c8e405fa3a4bdd78e7d6b13df6ccf2b"
+     "size": 2555284,
+     "sha256": "acf939ebcd3c6d04bdb0fd68fad215fc50a1dce1c746665fc4345fd0a9a91988"
     },
     {
      "path": "Ego/U9/Trunk.glb.import",
@@ -632,13 +632,13 @@
     },
     {
      "path": "Ego/U9/U9_Wheel.tscn",
-     "size": 649,
-     "sha256": "5ef8563ebe8b1175be8ab9c73a6e626d2259ad18fb1319bbf6eb95b7684f46c4"
+     "size": 770,
+     "sha256": "b30833c17eeeee3b00f1b8595fedca0d7b40dafb6efaf768954dcf03c58deb85"
     },
     {
      "path": "Ego/U9/Wheel_LF.glb",
-     "size": 474964,
-     "sha256": "954df32acee2c4ffe0fce60314c07faf879657b023b1d4bd8974b42eebea4c74"
+     "size": 484836,
+     "sha256": "6c50581e0f5d8583fda3fd0d8369e2c50985c8a831f7ac063dd0ca8e2593ace6"
     },
     {
      "path": "Ego/U9/Wheel_LF.glb.import",
@@ -647,8 +647,8 @@
     },
     {
      "path": "Ego/U9/Wheel_LR.glb",
-     "size": 481412,
-     "sha256": "f56bfa6f3decbdf83be7ccc600e5e1eb44f822e42eaf2f53ef2e950646e7d71d"
+     "size": 491284,
+     "sha256": "b3a667e78a6e9a4c23480ef76307fc6437981a87ba52b5e16d2a47b4c86cb455"
     },
     {
      "path": "Ego/U9/Wheel_LR.glb.import",
@@ -657,8 +657,8 @@
     },
     {
      "path": "Ego/U9/Wheel_RF.glb",
-     "size": 474900,
-     "sha256": "2d72b923e0f1bda61415f754f9bf36776ec9d7c1fc725ad7eff1a8c09bb16fd1"
+     "size": 484772,
+     "sha256": "70929d092ed6aa321b21cc9b1723931a753234bee5f040a797e4881c12e78666"
     },
     {
      "path": "Ego/U9/Wheel_RF.glb.import",
@@ -667,8 +667,8 @@
     },
     {
      "path": "Ego/U9/Wheel_RR.glb",
-     "size": 481220,
-     "sha256": "debe120338e7ba10459900440ff7d552a3c2e57d28b7e583d065ee7b5a124bec"
+     "size": 491092,
+     "sha256": "a0637023d4699be76147335e142e1567f402aa8e5033798248a213e6e31b2a68"
     },
     {
      "path": "Ego/U9/Wheel_RR.glb.import",
@@ -677,8 +677,8 @@
     },
     {
      "path": "Ego/U9/Window_LF.glb",
-     "size": 12028,
-     "sha256": "350e96cc9247bb5d2d3ec83f42e8a1faa8fc6a85e9c729c49128168fd31fd068"
+     "size": 46296,
+     "sha256": "f5baaeaf2753d0ca4d02a426065fec47f7391da5c4173ce2961816a4c4fcf248"
     },
     {
      "path": "Ego/U9/Window_LF.glb.import",
@@ -687,8 +687,8 @@
     },
     {
      "path": "Ego/U9/Window_LR.glb",
-     "size": 3400,
-     "sha256": "222fdc9460cefb0aab901634aa2c9aac2b7fc88fd2dd887d5ed6b6524faf2e17"
+     "size": 12584,
+     "sha256": "4a0e8b007bcdaf4ab5275dc0e6dede865e72ddad07accbd76b2d3d31cc5c6d53"
     },
     {
      "path": "Ego/U9/Window_LR.glb.import",
@@ -697,8 +697,8 @@
     },
     {
      "path": "Ego/U9/Window_RF.glb",
-     "size": 12028,
-     "sha256": "7cf89c4f881963b558d7314b36a267ee35ea84133c1937180d2190c5db1af82a"
+     "size": 46296,
+     "sha256": "6fd31b884589e254310a86d8aa6b3aafc50003c188dc9d10173de3e33f8db1d3"
     },
     {
      "path": "Ego/U9/Window_RF.glb.import",
@@ -707,8 +707,8 @@
     },
     {
      "path": "Ego/U9/Window_RR.glb",
-     "size": 3404,
-     "sha256": "62b4411435fea0fc29a8f477bdeff5d22850b719d74546c981f32359eb5155d9"
+     "size": 12584,
+     "sha256": "6f5ed17a8946989fca5339b5f46ef770b1a13614f05d35df086d5679947f843e"
     },
     {
      "path": "Ego/U9/Window_RR.glb.import",
@@ -717,8 +717,8 @@
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
-     "size": 65016,
-     "sha256": "da184e271f5707da2175e21048afadd66914ec8ef237df63ee0265343f8de577"
+     "size": 64566,
+     "sha256": "b03c5a5ec1805921a26adfdd8efd48aa0ff0b6d782d8a11097e603b279753f66"
     }
    ],
    "needs": [
@@ -841,61 +841,61 @@
     "spin": [
      {
       "path": "models/u9red/preview/spin_00.jpg",
-      "size": 64948,
-      "sha256": "5782d23319e1b48b23335a83ea6489b7f7566a1f17f2a0e96947fec4049ec8c1"
+      "size": 74960,
+      "sha256": "69befcb5d84cf77dace47a034e4fa601be6bd3caab4141adfe79e3b08fdc1918"
      },
      {
       "path": "models/u9red/preview/spin_01.jpg",
-      "size": 55120,
-      "sha256": "58028af61ff36b548a38f065608a8ef921b4efb596fbf9848aaff52239c9318b"
+      "size": 60680,
+      "sha256": "a7ab0765e12a6e320096968795104797712f7f36bd9623547acdd61b53a9d215"
      },
      {
       "path": "models/u9red/preview/spin_02.jpg",
-      "size": 57965,
-      "sha256": "cfdd3c4dc97a7091180e996fb1c424e905beed00f447f61ca70b93ad389cbd47"
+      "size": 78443,
+      "sha256": "c952af80cea5303f7e4b473b75e30a0e4bb6c4f29c524400e1b9daa76dde511c"
      },
      {
       "path": "models/u9red/preview/spin_03.jpg",
-      "size": 55120,
-      "sha256": "58028af61ff36b548a38f065608a8ef921b4efb596fbf9848aaff52239c9318b"
+      "size": 100936,
+      "sha256": "c82aaad632ba83890458199470f9c82253ebe16c3f0c9b63881160a26ae07b16"
      }
     ],
     "shots": [
      {
       "title": "前45",
       "path": "models/u9red/preview/shot_front.jpg",
-      "size": 65695,
-      "sha256": "fcd183693da08cbc29174ef202114877e4d4e2f6da8992ab4fe55a49062aaad8"
+      "size": 74960,
+      "sha256": "69befcb5d84cf77dace47a034e4fa601be6bd3caab4141adfe79e3b08fdc1918"
      },
      {
       "title": "后45",
       "path": "models/u9red/preview/shot_rear.jpg",
-      "size": 58433,
-      "sha256": "b937a05863cf15133e63c89c9bc44503fdfa383b0c5de44e3e7f0ccc67a548d1"
+      "size": 78443,
+      "sha256": "c952af80cea5303f7e4b473b75e30a0e4bb6c4f29c524400e1b9daa76dde511c"
      },
      {
       "title": "侧面",
       "path": "models/u9red/preview/shot_side.jpg",
-      "size": 55692,
-      "sha256": "3a405b0cd19abc9ea133782bb529ab722b3126bb3c99617545c205ad3a2e9959"
+      "size": 60680,
+      "sha256": "a7ab0765e12a6e320096968795104797712f7f36bd9623547acdd61b53a9d215"
      },
      {
       "title": "开门开盖",
       "path": "models/u9red/preview/shot_open.jpg",
-      "size": 73548,
-      "sha256": "9f57b12668a7fe6815bafb91c6d02eb76f15815342204de17fbb280edaec1152"
+      "size": 100936,
+      "sha256": "c82aaad632ba83890458199470f9c82253ebe16c3f0c9b63881160a26ae07b16"
      }
     ]
    },
-   "download_size": 10062134
+   "download_size": 18175355
   },
   {
    "id": "u9redblack",
    "name": "仰望 U9 红黑",
-   "version": "1.4",
+   "version": "1.9",
    "author": "gan",
    "description": "红色仰望 U9 黑顶配色（Model Y 适配）：深金属红车身、黑色车顶/后甲板/尾翼、黑轮毂银边。开门/开盖/车窗同步，刹车灯/转向/日行/倒车/雾灯信号同步，车轮转向滚动联动。",
-   "changes": "原厂模型几何删除（实例缩小/空网格/空车轮刹车场景，保留节点结构防脚本崩溃），只显示U9。",
+   "changes": "v18: surface smoothing (geometry-recomputed smooth normals <50deg, outer-skin subdivision x3 faces, compact prims)",
    "requires": {
     "cars": [
      "MODEL_Y"
@@ -916,62 +916,62 @@
     {
      "path": ".import/Body.glb-550f804e46c2e9a5b359c1d60067d161.md5",
      "size": 91,
-     "sha256": "ce907c69681653b14940342f41b8c2431b0ab4f84a01a86f1384203252b212ca"
+     "sha256": "e40bff488fdf615e6c02ee0b3fb414d99b0266497b8c760ddf6e9ba547811d41"
     },
     {
      "path": ".import/Body.glb-550f804e46c2e9a5b359c1d60067d161.scn",
-     "size": 4073088,
-     "sha256": "b30456cfb526f4f3f84b78022ec49473f7f018d0ef2977a6720abe0193ce6dd7"
+     "size": 6067046,
+     "sha256": "1df5db4e10eef5436a796640530d19c95a180fa1c92de4824521e51d9df8a81f"
     },
     {
      "path": ".import/Door_LF.glb-0d3825cc3b9a8ad0ceda7b2ef92b9c5e.md5",
      "size": 91,
-     "sha256": "005896d4cc7495919e3ed723a1b58bb194d7c5782f096a3f4bf3a5eea91445ec"
+     "sha256": "a8ee9b1275e14e68f5fcfc510ac7004d8785d0a89d6e281ace2b2797e6340e96"
     },
     {
      "path": ".import/Door_LF.glb-0d3825cc3b9a8ad0ceda7b2ef92b9c5e.scn",
-     "size": 190528,
-     "sha256": "981fde2017f4f30a1df128b2b0fefe90009ccfa1e85b904478655a3199558125"
+     "size": 332524,
+     "sha256": "dcb81c955ce738556c05ed8278298d73a3aee5cb1acaecc21ec167e5cc06a72a"
     },
     {
      "path": ".import/Door_LR.glb-8ed7ab04906b68beb9150b8813676aee.md5",
      "size": 91,
-     "sha256": "ba55ca46493fc9a6da864aa00c0b5c8216a7cead97cb9202f667b0011c894806"
+     "sha256": "6cbbc149c63818032fb313487da438cae2c64d806ac52db5ef3eafd866254cf1"
     },
     {
      "path": ".import/Door_LR.glb-8ed7ab04906b68beb9150b8813676aee.scn",
-     "size": 154460,
-     "sha256": "74cfd27d772f866b74c848707a652ddd1b700b7eccb00b78e5ff98d3c49e8353"
+     "size": 432110,
+     "sha256": "5ae1e58c4d13ccf2feec6f72fb0a246123f51747661ba9d7e92585d29d3faaba"
     },
     {
      "path": ".import/Door_RF.glb-9f5f51e633d9b920e947858ab9aa88d2.md5",
      "size": 91,
-     "sha256": "2b261b7ed3ba981ed6214a16743af4ff6d2b2117d185f34495ffe8b423a642d8"
+     "sha256": "1f1b373d53fd6488b1c3e59d4ae0f60b6ef83176a22b000e89c2ee74e6d1d1a5"
     },
     {
      "path": ".import/Door_RF.glb-9f5f51e633d9b920e947858ab9aa88d2.scn",
-     "size": 190576,
-     "sha256": "f28fea242f190b2fb5f4e51b365b5d57e04fa528e7eb4bfdb3325d799a15262e"
+     "size": 332380,
+     "sha256": "235da3b48a5a6654b5856648c83474f6f70db1dd3cd168b577311646a3b857f1"
     },
     {
      "path": ".import/Door_RR.glb-51fc4e1bcf5345235ab2fab01bd4c6eb.md5",
      "size": 91,
-     "sha256": "c789f5ede1b639a5883f95d74405fc18c65fd50e2c9678a7fc17689332ece23a"
+     "sha256": "f7ff4fed8d7ca733f3afa9216f0a64341e47db72e3795ec9bf89daca60816080"
     },
     {
      "path": ".import/Door_RR.glb-51fc4e1bcf5345235ab2fab01bd4c6eb.scn",
-     "size": 156664,
-     "sha256": "7e2fd0682f523caf59ead25af80546061f68e57c9b53d441c40fa9d37c44533c"
+     "size": 435514,
+     "sha256": "674515fbdbd68aae2274dfb615a5cb90e130c92a0af3dae42a8ebea31fbd10d5"
     },
     {
      "path": ".import/Hood.glb-900594f0439f0b17238ec9b2f39818b4.md5",
      "size": 91,
-     "sha256": "7e67f60d8ee1a77ecdd49192db2800d9f73d78d5b171c856eba4e999316e04b3"
+     "sha256": "bdb53f9982f8fcbf87373656cabd0f6f90815f8d8cd09da8c08cbb603fa09100"
     },
     {
      "path": ".import/Hood.glb-900594f0439f0b17238ec9b2f39818b4.scn",
-     "size": 150650,
-     "sha256": "7f95689703a4b3df6a3722b664f97f16e84e3e56ea8ffb8f96086960e665585a"
+     "size": 486019,
+     "sha256": "dcd644195f06e751417d3b8d1d3a2e9f4750435c1a1101e8390876d7a3063233"
     },
     {
      "path": ".import/Lamp_Brake_C.glb-9a909ddec9a89fa758bdcc984901856f.md5",
@@ -1096,92 +1096,92 @@
     {
      "path": ".import/Trunk.glb-a227482de58e7e2a9c5a986eab3ad338.md5",
      "size": 91,
-     "sha256": "35e0ca84657051c0a10dea06e301bc718a00c4d84f9db7f56b9129709317d713"
+     "sha256": "cac0df28fdde6985a018b6660882300dfaa87a41c722be04f5b456b15ef38e77"
     },
     {
      "path": ".import/Trunk.glb-a227482de58e7e2a9c5a986eab3ad338.scn",
-     "size": 599567,
-     "sha256": "236f0d2c0a0a3f35c2e084239efd749411e03ad304c13f4d0101390503fbcfc4"
+     "size": 1144092,
+     "sha256": "c6882acda8db54bb7bdbe33c3d8383d0d2109a261d329e2bf4efc5da3f811cdb"
     },
     {
      "path": ".import/Wheel_LF.glb-8c51b98a35477dcda7874f474b2e8cb1.md5",
      "size": 91,
-     "sha256": "49af4d76d4a673e48804de3300860e67344f6060f50b78c6e1636ba352a92f5f"
+     "sha256": "6e8706d18ca0103be48b70500c66f672083c2d2379089a950026af8534c347ed"
     },
     {
      "path": ".import/Wheel_LF.glb-8c51b98a35477dcda7874f474b2e8cb1.scn",
-     "size": 266897,
-     "sha256": "fb8513df65536ecd270cf7e807706f81ac54e13aaa87a66e4d24500221a97fc2"
+     "size": 296094,
+     "sha256": "b0edec92189ea5cd41568833067a988f4844cd459bd971fc23ef1c5c33ac542f"
     },
     {
      "path": ".import/Wheel_LR.glb-b7786929d9b5ff98dfa92bbe4416b0a2.md5",
      "size": 91,
-     "sha256": "9cfc92d1d28b6bfb6028871aec8994cbab790ae96522cecd6793cd951a3737dc"
+     "sha256": "cd1a393ba6fcbd0a2bbd689929f660b57a20c2500d0af8aff5619524137ca0a6"
     },
     {
      "path": ".import/Wheel_LR.glb-b7786929d9b5ff98dfa92bbe4416b0a2.scn",
-     "size": 275241,
-     "sha256": "44a7ba82e17ff8b0692b6422f95de2acc05c5e895a66e3df63c2d575ce8164c4"
+     "size": 304438,
+     "sha256": "1484193cfb3f1edd716e3db1017a4b2f78594011670ccfa43e52d873e9dd89ec"
     },
     {
      "path": ".import/Wheel_RF.glb-1348a49efc8e56eb8573d8fba417745c.md5",
      "size": 91,
-     "sha256": "886373c4610d3f0ce659bcf619f9a638d33abffe3b022e454ef3404b8380d048"
+     "sha256": "e81bc0d2b0a29dded41ca17894879c20356d64e99a3efcdd9a0780d9f384c50c"
     },
     {
      "path": ".import/Wheel_RF.glb-1348a49efc8e56eb8573d8fba417745c.scn",
-     "size": 266801,
-     "sha256": "296b0af86ede7c26e122874a8f54632a92dec6ad635194debb181779020f0b47"
+     "size": 295998,
+     "sha256": "7bdc4d8e9332cf31b3e9385a6d5baa29b53f9006f8fa10d2de8f721482cbb61e"
     },
     {
      "path": ".import/Wheel_RR.glb-57b2e6cc9a205f56d665c9536432328c.md5",
      "size": 91,
-     "sha256": "91197078fdff73a72512dcc572d64646f2baa004c6467d7ec958dfeae0846fe4"
+     "sha256": "8d3be82a06e69ef179fa6ed2cfcbc8287c56d5461d769166a42bbaef61bf08dc"
     },
     {
      "path": ".import/Wheel_RR.glb-57b2e6cc9a205f56d665c9536432328c.scn",
-     "size": 274953,
-     "sha256": "d20ad621820fa79c5bdd0b2676d3b15844e70995e1f4f0ce32aa4be489fd9e20"
+     "size": 304154,
+     "sha256": "312335bf7d6af391a4db1344a9fcc6d7cf169482758f2916206f3ba459c2a61b"
     },
     {
      "path": ".import/Window_LF.glb-a45e7968f7eecb89c55333e5bb397cd5.md5",
      "size": 91,
-     "sha256": "5930fc0291755e0a517a9e277ecf28cca8759cc1f1be85a24e6117f9f095709b"
+     "sha256": "db5115bab77ca655ac5c2adc9da7254e4ac47695c7abe0d6854f931a856744da"
     },
     {
      "path": ".import/Window_LF.glb-a45e7968f7eecb89c55333e5bb397cd5.scn",
-     "size": 8263,
-     "sha256": "28cd15d871a026a8153f666ccf74e5cb322b2290b4a183c8026a16ffe0c972a9"
+     "size": 30807,
+     "sha256": "ee38ef5539af2562a6882bd17282dca43c8592072a6ec67b1b6ca047ead78679"
     },
     {
      "path": ".import/Window_LR.glb-fd60af438cea6f3efc75d6bb21399459.md5",
      "size": 91,
-     "sha256": "b0e5c7040c658a69774ed399ccc9c0a009f7fd2d60164d1022f55fa9e905abc9"
+     "sha256": "241ca790f0fd28888ff02892f2daeed173bf954f09095db996eaa4edcc319009"
     },
     {
      "path": ".import/Window_LR.glb-fd60af438cea6f3efc75d6bb21399459.scn",
-     "size": 2491,
-     "sha256": "aec88589b0a4819d3c966d943e25dbe3e36e29b95b7f8d7ea7c1111ee31b880c"
+     "size": 8599,
+     "sha256": "26d1f1c4c2a512cbc805ec3643da300ccf19bb5719512e688599526def55f9b9"
     },
     {
      "path": ".import/Window_RF.glb-303099fb71bcfc4dbe6ee0815252a750.md5",
      "size": 91,
-     "sha256": "717758d744b2d70ecaa0b61e81b74dfa8eda953a69386f3514dbdd54cbd968e2"
+     "sha256": "243e21ab03bbe148aac4d6ac3c1d5bd76f98590f843d18507e90a76e3a59e128"
     },
     {
      "path": ".import/Window_RF.glb-303099fb71bcfc4dbe6ee0815252a750.scn",
-     "size": 8263,
-     "sha256": "38d4ef888edc0c98f06019f5b95dae017bc42e871db1d912474dbb3016ff3705"
+     "size": 30807,
+     "sha256": "ae1bffc6b4b0a0abf6127fe6d5fbe431eb171439b788b5674b24f5e7072fac99"
     },
     {
      "path": ".import/Window_RR.glb-5a442092267ae5dd5517f17fdae8efec.md5",
      "size": 91,
-     "sha256": "20f4ff3e7e22f9baaf36c4e4279dc1f1b198115b35c2c0e1906fac370dfc9543"
+     "sha256": "bfe666d051fc2eb8207704f5ec1970ae02483d266266ecd2ffb23f462f758e22"
     },
     {
      "path": ".import/Window_RR.glb-5a442092267ae5dd5517f17fdae8efec.scn",
-     "size": 2491,
-     "sha256": "c7fe9228c20091aa420311d8b68b565f65f085932ef44ab5d2f70fb1b2aed10e"
+     "size": 8599,
+     "sha256": "973a8f6e2fcd5f43c6651bb3e0e38a28ab27461242bf714838b680c43f68fab3"
     },
     {
      "path": "Ego/U9/BlackTop.material",
@@ -1190,8 +1190,8 @@
     },
     {
      "path": "Ego/U9/Body.glb",
-     "size": 3388096,
-     "sha256": "f61ee7d30606d8df3ca057345b86b0da5bccc1956a94e9b32c242f61b441513a"
+     "size": 6409336,
+     "sha256": "991e48bbc017cf2c61144c05ab6aead723cc91971cc93358edfc7ef2ab55bd6e"
     },
     {
      "path": "Ego/U9/Body.glb.import",
@@ -1210,8 +1210,8 @@
     },
     {
      "path": "Ego/U9/Carpaint.material",
-     "size": 1637,
-     "sha256": "2fbe78824fa2c31b74270bf8994aaaf056521c6e36e97784011905857aec885a"
+     "size": 1625,
+     "sha256": "dc84d1bc4682b23f1a42c209fd784ac600b2292ab0c68b531918de52b5d09605"
     },
     {
      "path": "Ego/U9/Chassis.material",
@@ -1220,13 +1220,13 @@
     },
     {
      "path": "Ego/U9/Details.material",
-     "size": 788416,
-     "sha256": "b369372ec5c16f64dce411dc93dec763cc15dbe08f7159db976899003d6c7174"
+     "size": 788404,
+     "sha256": "48be614f1b9d9fdd112e1a8dd4d883fecefa83b40e7803ce19c9d6eca8bb0d1e"
     },
     {
      "path": "Ego/U9/Door_LF.glb",
-     "size": 357556,
-     "sha256": "bab7b8b3553864c5a3a2e2a7bd4daed33b0a42d03ce7270fbccb180babe71865"
+     "size": 648832,
+     "sha256": "c6da9a98e16e8360679808b7334766087a06e33d6eeac78a03cf72cf6c1cf542"
     },
     {
      "path": "Ego/U9/Door_LF.glb.import",
@@ -1235,8 +1235,8 @@
     },
     {
      "path": "Ego/U9/Door_LR.glb",
-     "size": 321400,
-     "sha256": "48f47d8b3f49a8f2a94671e65f00c8a759e3ca3a17e0f9ec5fb01581d1bd27e8"
+     "size": 799880,
+     "sha256": "ec7b4e15d61d69aeecea4911699bc4927fa8f448e4277159ae1bfbd62be9b97d"
     },
     {
      "path": "Ego/U9/Door_LR.glb.import",
@@ -1245,8 +1245,8 @@
     },
     {
      "path": "Ego/U9/Door_RF.glb",
-     "size": 357584,
-     "sha256": "ab7909ac0e7c1652f3c26bd350400df54f7f684b5717c970ea2a95b3dbbbd5a8"
+     "size": 648556,
+     "sha256": "f58aa8f902cb7b5f64977306ce300750def138bf64e33218739c32b7286468d4"
     },
     {
      "path": "Ego/U9/Door_RF.glb.import",
@@ -1255,8 +1255,8 @@
     },
     {
      "path": "Ego/U9/Door_RR.glb",
-     "size": 322988,
-     "sha256": "3e63af04527ed7576bf75ebd8d8f0bce377535228392aa3958b28e7f37dcfa65"
+     "size": 804724,
+     "sha256": "667c0697ef9a13f4e95044d5943665fffb5d98791dd65ab55ab71964ce84538b"
     },
     {
      "path": "Ego/U9/Door_RR.glb.import",
@@ -1275,8 +1275,8 @@
     },
     {
      "path": "Ego/U9/Hood.glb",
-     "size": 363244,
-     "sha256": "a6a1dd5112e9902ce9383963e0d29d18958e60bcb2a3f403dc48458d175f0d22"
+     "size": 862792,
+     "sha256": "1cb5920bc07ef60d1cf0229c786d3cd99e4fe34a40de76d9eabb95ca74c0fccb"
     },
     {
      "path": "Ego/U9/Hood.glb.import",
@@ -1286,7 +1286,7 @@
     {
      "path": "Ego/U9/Hub.material",
      "size": 1627,
-     "sha256": "32c8d3cbe7da9d77da6b0e6d15a004bbba999de981e8b6b8b7e26da4015400dc"
+     "sha256": "baa7e94276ff7299c4247981fc14f933ca8179c23ac28e839a41da2c71059558"
     },
     {
      "path": "Ego/U9/Interior.material",
@@ -1485,18 +1485,18 @@
     },
     {
      "path": "Ego/U9/Spoke.material",
-     "size": 1631,
-     "sha256": "50a66459cf4eb0a035494ea6eb90503277cec0fb1b6e6a19da7fff4ad6f7ada1"
+     "size": 1619,
+     "sha256": "0acf5587e79d64451b195226c6925cfd48d709b193fc7ae639fee8370c6e47d5"
     },
     {
      "path": "Ego/U9/Tire.material",
      "size": 198574,
-     "sha256": "fdc311d7d79e3e481c5436ee206b59dac42c1d89e4ef2e11a0edaa00a066d7d0"
+     "sha256": "cb1515c672f3534f84afce563076de8beb49a19bd4bd43e30187ee186bd6cb41"
     },
     {
      "path": "Ego/U9/Trunk.glb",
-     "size": 1540424,
-     "sha256": "e181548425748aaa4ba574172c6d55d8a13cecc41bcff2bdbef1c70c38671615"
+     "size": 2573176,
+     "sha256": "7b731f181f20d2d192e8474c6753900d3d67736135bde6536bb4e042effadc33"
     },
     {
      "path": "Ego/U9/Trunk.glb.import",
@@ -1525,13 +1525,13 @@
     },
     {
      "path": "Ego/U9/U9_Wheel.tscn",
-     "size": 649,
-     "sha256": "5ef8563ebe8b1175be8ab9c73a6e626d2259ad18fb1319bbf6eb95b7684f46c4"
+     "size": 770,
+     "sha256": "b30833c17eeeee3b00f1b8595fedca0d7b40dafb6efaf768954dcf03c58deb85"
     },
     {
      "path": "Ego/U9/Wheel_LF.glb",
-     "size": 474840,
-     "sha256": "c218b5b75be2feb21f6677a143b6d76fd2dcbd9ad10903e2b311977761a7bcdd"
+     "size": 484716,
+     "sha256": "748cde48a117c9f6c15c796a04798516973a9b8729d321fb9bd2777c2a8a8142"
     },
     {
      "path": "Ego/U9/Wheel_LF.glb.import",
@@ -1540,8 +1540,8 @@
     },
     {
      "path": "Ego/U9/Wheel_LR.glb",
-     "size": 481292,
-     "sha256": "dd24beebfbf328ead26bfc450d217c51427fa96332d1d9e70a1401e29d76c8aa"
+     "size": 491164,
+     "sha256": "5530b79b75ea1f9d11243d50dfa9dd8aa810e23635f3be1ddd08c0f066bd49ce"
     },
     {
      "path": "Ego/U9/Wheel_LR.glb.import",
@@ -1550,8 +1550,8 @@
     },
     {
      "path": "Ego/U9/Wheel_RF.glb",
-     "size": 474776,
-     "sha256": "a0724244a8ac2f6adf6af4a985840c903427e24c19035ce33fe671999e8fd4d4"
+     "size": 484648,
+     "sha256": "208e3d0fdfdbd66eb7f3fd04b6726998e7d3611e1d149e8b16e503ef213e9bfb"
     },
     {
      "path": "Ego/U9/Wheel_RF.glb.import",
@@ -1560,8 +1560,8 @@
     },
     {
      "path": "Ego/U9/Wheel_RR.glb",
-     "size": 481096,
-     "sha256": "326915d9bafef7743f28f89ab13b9f88f3787fd17ad511b7a4ab433c1afcaef9"
+     "size": 490968,
+     "sha256": "0e241f769c9fc3c632cfc57969ce91bc39b46fb3721049121d0703ad642f0490"
     },
     {
      "path": "Ego/U9/Wheel_RR.glb.import",
@@ -1570,8 +1570,8 @@
     },
     {
      "path": "Ego/U9/Window_LF.glb",
-     "size": 12028,
-     "sha256": "350e96cc9247bb5d2d3ec83f42e8a1faa8fc6a85e9c729c49128168fd31fd068"
+     "size": 46296,
+     "sha256": "f5baaeaf2753d0ca4d02a426065fec47f7391da5c4173ce2961816a4c4fcf248"
     },
     {
      "path": "Ego/U9/Window_LF.glb.import",
@@ -1580,8 +1580,8 @@
     },
     {
      "path": "Ego/U9/Window_LR.glb",
-     "size": 3400,
-     "sha256": "222fdc9460cefb0aab901634aa2c9aac2b7fc88fd2dd887d5ed6b6524faf2e17"
+     "size": 12584,
+     "sha256": "4a0e8b007bcdaf4ab5275dc0e6dede865e72ddad07accbd76b2d3d31cc5c6d53"
     },
     {
      "path": "Ego/U9/Window_LR.glb.import",
@@ -1590,8 +1590,8 @@
     },
     {
      "path": "Ego/U9/Window_RF.glb",
-     "size": 12028,
-     "sha256": "7cf89c4f881963b558d7314b36a267ee35ea84133c1937180d2190c5db1af82a"
+     "size": 46296,
+     "sha256": "6fd31b884589e254310a86d8aa6b3aafc50003c188dc9d10173de3e33f8db1d3"
     },
     {
      "path": "Ego/U9/Window_RF.glb.import",
@@ -1600,8 +1600,8 @@
     },
     {
      "path": "Ego/U9/Window_RR.glb",
-     "size": 3404,
-     "sha256": "62b4411435fea0fc29a8f477bdeff5d22850b719d74546c981f32359eb5155d9"
+     "size": 12584,
+     "sha256": "6f5ed17a8946989fca5339b5f46ef770b1a13614f05d35df086d5679947f843e"
     },
     {
      "path": "Ego/U9/Window_RR.glb.import",
@@ -1610,8 +1610,8 @@
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
-     "size": 65016,
-     "sha256": "da184e271f5707da2175e21048afadd66914ec8ef237df63ee0265343f8de577"
+     "size": 64566,
+     "sha256": "b03c5a5ec1805921a26adfdd8efd48aa0ff0b6d782d8a11097e603b279753f66"
     }
    ],
    "needs": [
@@ -1734,53 +1734,53 @@
     "spin": [
      {
       "path": "models/u9redblack/preview/spin_00.jpg",
-      "size": 72591,
-      "sha256": "415533328921d751a3c40ed904dcc7abdf132e1426d92abdf751b50e0fe62fc6"
+      "size": 73501,
+      "sha256": "4775e4250c4cbc7fc4c6c27c0feefb8e7e04a814bb3033cfff17f8a997de330f"
      },
      {
       "path": "models/u9redblack/preview/spin_01.jpg",
-      "size": 65960,
-      "sha256": "ec263b513c562e715b3dcdb1fc2047dbca38b2c8b7ada6860ef6d0a16972d012"
+      "size": 59358,
+      "sha256": "b3ca045eed39400ab90023c069cd8d9abddc99d2013c7854f1dec0cd3779b7dd"
      },
      {
       "path": "models/u9redblack/preview/spin_02.jpg",
-      "size": 64797,
-      "sha256": "4e3c0b464f9d88eaaaa853e0bd8080dd196c7dfe93987a05a04053188ea7c263"
+      "size": 76381,
+      "sha256": "694c4db9cff073b3145e66d80ff09490b380046d3d6953a438226be2a876fef0"
      },
      {
       "path": "models/u9redblack/preview/spin_03.jpg",
-      "size": 65960,
-      "sha256": "ec263b513c562e715b3dcdb1fc2047dbca38b2c8b7ada6860ef6d0a16972d012"
+      "size": 98973,
+      "sha256": "ceda7361527b7a49771bc7394f7b3f7a6e5e47611aeb6376a62894a2c8e2c34d"
      }
     ],
     "shots": [
      {
       "title": "前45",
       "path": "models/u9redblack/preview/shot_front.jpg",
-      "size": 73054,
-      "sha256": "fed0a60bafef07453b691f30f33b61289f6fc4fb13f0f08b5696d943004afb5f"
+      "size": 73501,
+      "sha256": "4775e4250c4cbc7fc4c6c27c0feefb8e7e04a814bb3033cfff17f8a997de330f"
      },
      {
       "title": "后45",
       "path": "models/u9redblack/preview/shot_rear.jpg",
-      "size": 64881,
-      "sha256": "e396f98aeb510b3d56d1c38a7ec5cde7f840331914af7415a69d689540d48c66"
+      "size": 76381,
+      "sha256": "694c4db9cff073b3145e66d80ff09490b380046d3d6953a438226be2a876fef0"
      },
      {
       "title": "侧面",
       "path": "models/u9redblack/preview/shot_side.jpg",
-      "size": 66123,
-      "sha256": "93deef553058757bdfa1f6522deb5ae62e36feb53255b07acfcd0b613756ca74"
+      "size": 59358,
+      "sha256": "b3ca045eed39400ab90023c069cd8d9abddc99d2013c7854f1dec0cd3779b7dd"
      },
      {
       "title": "开门开盖",
       "path": "models/u9redblack/preview/shot_open.jpg",
-      "size": 85031,
-      "sha256": "3da530868736b6778ca892538e08f0c5edcdad684706109eebf8252007f9058a"
+      "size": 98973,
+      "sha256": "ceda7361527b7a49771bc7394f7b3f7a6e5e47611aeb6376a62894a2c8e2c34d"
      }
     ]
    },
-   "download_size": 11462174
+   "download_size": 18205452
   }
  ]
 }

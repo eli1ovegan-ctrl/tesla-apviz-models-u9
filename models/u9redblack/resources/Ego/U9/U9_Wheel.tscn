@@ -1,21 +1,21 @@
-[gd_scene load_steps=4 format=2]
+[gd_scene load_steps=5 format=2]
 
-[ext_resource path="res://Ego/U9/U9_Empty.mesh" type="ArrayMesh" id=1]
-[ext_resource path="res://Ego/U9/U9_Hidden.material" type="Material" id=2]
-[ext_resource path="res://Ego/U9/U9_Wheel.gd" type="Script" id=3]
+[ext_resource path="res://Ego/U9/Wheel_LF.glb" type="PackedScene" id=1]
+[ext_resource path="res://Ego/U9/U9_Empty.mesh" type="ArrayMesh" id=2]
+[ext_resource path="res://Ego/U9/U9_Hidden.material" type="Material" id=3]
+[ext_resource path="res://Ego/U9/U9_Wheel.gd" type="Script" id=4]
 
 [node name="Spatial" type="Spatial"]
-script = ExtResource( 3 )
+script = ExtResource( 4 )
 
-[node name="Wheel" type="MeshInstance" parent="."]
-mesh = ExtResource( 1 )
-material/0 = ExtResource( 2 )
+[node name="Wheel" parent="." instance=ExtResource( 1 )]
+transform = Transform( 0.952381, 0, 0, 0, 0.952381, 0, 0, 0, 1, -0.167619, 0.0167596, 0.075197 )
 
 [node name="HubFront" type="MeshInstance" parent="."]
-mesh = ExtResource( 1 )
-material/0 = ExtResource( 2 )
+mesh = ExtResource( 2 )
+material/0 = ExtResource( 3 )
 
 [node name="HubRear" type="MeshInstance" parent="."]
 visible = false
-mesh = ExtResource( 1 )
-material/0 = ExtResource( 2 )
+mesh = ExtResource( 2 )
+material/0 = ExtResource( 3 )

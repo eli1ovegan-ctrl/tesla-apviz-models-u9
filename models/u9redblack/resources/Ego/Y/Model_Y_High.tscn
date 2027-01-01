@@ -695,7 +695,7 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 [ext_resource path="res://Ego/U9/U9_Brakes.tscn" type="PackedScene" id=173]
 
 [sub_resource type="Shader" id=200]
-code = "shader_type canvas_item;\nvoid fragment(){ vec2 px=SCREEN_PIXEL_SIZE; vec4 cc=texture(SCREEN_TEXTURE,SCREEN_UV); vec3 n=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(0,-px.y)).rgb; vec3 s=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(0,px.y)).rgb; vec3 w=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(-px.x,0)).rgb; vec3 e=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(px.x,0)).rgb; vec3 avg=(n+s+w+e)*0.25; float lc=dot(cc.rgb,vec3(0.299,0.587,0.114)); float la=dot(avg,vec3(0.299,0.587,0.114)); float blend=clamp(abs(lc-la)*4.0,0.0,0.8); COLOR=vec4(mix(cc.rgb,avg,blend*0.85),cc.a); }"
+code = "shader_type canvas_item;\nvoid fragment(){ vec2 px=SCREEN_PIXEL_SIZE; vec4 cc=texture(SCREEN_TEXTURE,SCREEN_UV); vec3 n=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(0,-px.y)).rgb; vec3 s=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(0,px.y)).rgb; vec3 w=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(-px.x,0)).rgb; vec3 e=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(px.x,0)).rgb; vec3 nw=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(-px.x,-px.y)).rgb; vec3 ne=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(px.x,-px.y)).rgb; vec3 sw=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(-px.x,px.y)).rgb; vec3 se=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(px.x,px.y)).rgb; vec3 avg=(n+s+w+e)*0.25; vec3 avg8=(n+s+w+e+nw+ne+sw+se)*0.125; float lc=dot(cc.rgb,vec3(0.299,0.587,0.114)); float la=dot(avg,vec3(0.299,0.587,0.114)); float blend=clamp(abs(lc-la)*6.0,0.0,0.92); COLOR=vec4(mix(cc.rgb,mix(avg,avg8,0.5),blend),cc.a); }"
 
 [sub_resource type="ShaderMaterial" id=201]
 shader = SubResource( 200 )
@@ -1527,18 +1527,6 @@ material/0 = ExtResource( 171 )
 
 [node name="YangwangU9" parent="." instance=ExtResource( 116 )]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
-
-[node name="U9Wheel_LF" parent="Spatials/Wheel_RF_Spatial" instance=ExtResource( 117 )]
-transform = Transform( 0.952381, 0, 0, 0, 0.952381, 0, 0, 0, 1, -0.167619, 0.0167596, 0.075197 )
-
-[node name="U9Wheel_RF" parent="Spatials/Wheel_LF_Spatial" instance=ExtResource( 118 )]
-transform = Transform( -0.952381, -0, -0, 0, 0.952381, 0, -0, -0, -1, 0.167619, 0.0165428, 0.073195 )
-
-[node name="U9Wheel_LR" parent="Spatials/Wheel_RR_Spatial" instance=ExtResource( 119 )]
-transform = Transform( 0.952381, 0, 0, 0, 0.952381, 0, 0, 0, 1, -0.171619, 0.0324738, 0.0554047 )
-
-[node name="U9Wheel_RR" parent="Spatials/Wheel_LR_Spatial" instance=ExtResource( 120 )]
-transform = Transform( -0.952381, -0, -0, 0, 0.952381, 0, -0, -0, -1, 0.171619, 0.0323365, 0.055096 )
 
 [node name="U9Door_LF" parent="Door_LF_Spatial" instance=ExtResource( 121 )]
 
