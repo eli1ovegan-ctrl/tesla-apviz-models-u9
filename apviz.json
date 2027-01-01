@@ -705,6 +705,716 @@
      "sha256": "50c12d60760119d0173cb9b55501d5e50e1b7dcd6f0c2f0121f6517c92aa7f84"
     }
    ]
+  },
+  {
+   "id": "u9redblack",
+   "name": "仰望 U9 红黑",
+   "version": "1.1",
+   "author": "gan",
+   "description": "红色仰望 U9 黑顶配色（Model Y 适配）：深金属红车身、黑色车顶/后甲板/尾翼、黑轮毂银边。开门/开盖/车窗同步，刹车灯/转向/日行/倒车/雾灯信号同步，车轮转向滚动联动。",
+   "changes": "修黑色侵染车身：侧围/C柱全红，黑只留车顶/后甲板/尾翼/玻璃。",
+   "requires": {
+    "cars": [
+     "MODEL_Y"
+    ],
+    "base_sha256": [
+     "de19bdb307f9d75a5684745602d7da0356d2a789592e6d827d0462460f74bcce"
+    ]
+   },
+   "root": "models/u9redblack/resources",
+   "pictures": "models/u9redblack/preview",
+   "files": [
+    {
+     "path": ".import/Body.glb-550f804e46c2e9a5b359c1d60067d161.md5",
+     "size": 91,
+     "sha256": "ce907c69681653b14940342f41b8c2431b0ab4f84a01a86f1384203252b212ca"
+    },
+    {
+     "path": ".import/Body.glb-550f804e46c2e9a5b359c1d60067d161.scn",
+     "size": 4073088,
+     "sha256": "b30456cfb526f4f3f84b78022ec49473f7f018d0ef2977a6720abe0193ce6dd7"
+    },
+    {
+     "path": ".import/Door_LF.glb-0d3825cc3b9a8ad0ceda7b2ef92b9c5e.md5",
+     "size": 91,
+     "sha256": "005896d4cc7495919e3ed723a1b58bb194d7c5782f096a3f4bf3a5eea91445ec"
+    },
+    {
+     "path": ".import/Door_LF.glb-0d3825cc3b9a8ad0ceda7b2ef92b9c5e.scn",
+     "size": 190528,
+     "sha256": "981fde2017f4f30a1df128b2b0fefe90009ccfa1e85b904478655a3199558125"
+    },
+    {
+     "path": ".import/Door_LR.glb-8ed7ab04906b68beb9150b8813676aee.md5",
+     "size": 91,
+     "sha256": "ba55ca46493fc9a6da864aa00c0b5c8216a7cead97cb9202f667b0011c894806"
+    },
+    {
+     "path": ".import/Door_LR.glb-8ed7ab04906b68beb9150b8813676aee.scn",
+     "size": 154460,
+     "sha256": "74cfd27d772f866b74c848707a652ddd1b700b7eccb00b78e5ff98d3c49e8353"
+    },
+    {
+     "path": ".import/Door_RF.glb-9f5f51e633d9b920e947858ab9aa88d2.md5",
+     "size": 91,
+     "sha256": "2b261b7ed3ba981ed6214a16743af4ff6d2b2117d185f34495ffe8b423a642d8"
+    },
+    {
+     "path": ".import/Door_RF.glb-9f5f51e633d9b920e947858ab9aa88d2.scn",
+     "size": 190576,
+     "sha256": "f28fea242f190b2fb5f4e51b365b5d57e04fa528e7eb4bfdb3325d799a15262e"
+    },
+    {
+     "path": ".import/Door_RR.glb-51fc4e1bcf5345235ab2fab01bd4c6eb.md5",
+     "size": 91,
+     "sha256": "c789f5ede1b639a5883f95d74405fc18c65fd50e2c9678a7fc17689332ece23a"
+    },
+    {
+     "path": ".import/Door_RR.glb-51fc4e1bcf5345235ab2fab01bd4c6eb.scn",
+     "size": 156664,
+     "sha256": "7e2fd0682f523caf59ead25af80546061f68e57c9b53d441c40fa9d37c44533c"
+    },
+    {
+     "path": ".import/Hood.glb-900594f0439f0b17238ec9b2f39818b4.md5",
+     "size": 91,
+     "sha256": "7e67f60d8ee1a77ecdd49192db2800d9f73d78d5b171c856eba4e999316e04b3"
+    },
+    {
+     "path": ".import/Hood.glb-900594f0439f0b17238ec9b2f39818b4.scn",
+     "size": 150650,
+     "sha256": "7f95689703a4b3df6a3722b664f97f16e84e3e56ea8ffb8f96086960e665585a"
+    },
+    {
+     "path": ".import/Lamp_Brake_C.glb-9a909ddec9a89fa758bdcc984901856f.md5",
+     "size": 91,
+     "sha256": "9cbf9acc96e17e28bd3476e23b273aa30de59bcd3162dd32cbb190c57a9faeae"
+    },
+    {
+     "path": ".import/Lamp_Brake_C.glb-9a909ddec9a89fa758bdcc984901856f.scn",
+     "size": 50980,
+     "sha256": "e0693121bc3ca46c14753cd312b61acf9ff0bdf8712a69e70419d9fea474282b"
+    },
+    {
+     "path": ".import/Lamp_Brake_L.glb-e6c8fb0eb36b49b81933e4b9df753655.md5",
+     "size": 91,
+     "sha256": "381ef20b455e813532816fc17c6af848f2d8b044e83bf38db7aa308cf68b04a7"
+    },
+    {
+     "path": ".import/Lamp_Brake_L.glb-e6c8fb0eb36b49b81933e4b9df753655.scn",
+     "size": 38112,
+     "sha256": "90b3124df5044a570985a95f2c0afb5fa84cdab296d528b70c03a341d94b0224"
+    },
+    {
+     "path": ".import/Lamp_Brake_R.glb-67a0cb6a75eaf11024fc212797f9c94b.md5",
+     "size": 91,
+     "sha256": "5d38534565de15731c4d2e03a981ebdba86a854daaa5a35fe3368a57b4ea5aa2"
+    },
+    {
+     "path": ".import/Lamp_Brake_R.glb-67a0cb6a75eaf11024fc212797f9c94b.scn",
+     "size": 38068,
+     "sha256": "96fdf6d8fbab01d4cb4bb82cea13257d81724ad5accaf17cb2d359c056111910"
+    },
+    {
+     "path": ".import/Lamp_DRL.glb-f44dab01ef35a42762d5ddf24561bc74.md5",
+     "size": 91,
+     "sha256": "748cca5489be9c034705a1e1e278a7dc97b1ad3e6ffb32aa2308d2c3d20b7818"
+    },
+    {
+     "path": ".import/Lamp_DRL.glb-f44dab01ef35a42762d5ddf24561bc74.scn",
+     "size": 83060,
+     "sha256": "290073a551cacc01ab6dc7bb92104a1c7fca0b2838ac3d8ea733801566961f36"
+    },
+    {
+     "path": ".import/Lamp_Fog_F.glb-7f2bb0562e421d84303d653e751ee4da.md5",
+     "size": 91,
+     "sha256": "fa5de4715a344e9cc204c873552afc4880c9ab0599956ca661decd2b1d7d2c7d"
+    },
+    {
+     "path": ".import/Lamp_Fog_F.glb-7f2bb0562e421d84303d653e751ee4da.scn",
+     "size": 34070,
+     "sha256": "67e5490d790dd97a40ac71f8a46f2f7c7f61b66d4d5ead86f354056e275d48c9"
+    },
+    {
+     "path": ".import/Lamp_Fog_R.glb-22e0744f2a7c2707a88eb47d8a61703a.md5",
+     "size": 91,
+     "sha256": "8f58250427203aa2a44f5bfef115f30a90d89e14714ed065fe149e4c5e094598"
+    },
+    {
+     "path": ".import/Lamp_Fog_R.glb-22e0744f2a7c2707a88eb47d8a61703a.scn",
+     "size": 21122,
+     "sha256": "65da9864ad05beebe9c7d255d65212bfe0c5a84cda050d186a534ef8a537979a"
+    },
+    {
+     "path": ".import/Lamp_Reverse.glb-82b7a978bb0e585c64fb885b1f28b38a.md5",
+     "size": 91,
+     "sha256": "4d804718dfe77d87cfe4d5a57391f1e8c3d486299aa682f0ef38a202c19157a4"
+    },
+    {
+     "path": ".import/Lamp_Reverse.glb-82b7a978bb0e585c64fb885b1f28b38a.scn",
+     "size": 31344,
+     "sha256": "db2a3cd302741492d9eec40ebcd49d2eb05026263fb19da820f444beea097302"
+    },
+    {
+     "path": ".import/Lamp_Tail.glb-e5e73e2f0b35084541d1ab9d125cdab7.md5",
+     "size": 91,
+     "sha256": "f67aed8c79bbdf944212a79c6c1d9c69e1ce3550d8bada0cf4f82511d6adeaff"
+    },
+    {
+     "path": ".import/Lamp_Tail.glb-e5e73e2f0b35084541d1ab9d125cdab7.scn",
+     "size": 74835,
+     "sha256": "e37532d4c15ce96c851c9803ef87850db367f1913cd4cfa6b8082f79592b2263"
+    },
+    {
+     "path": ".import/Lamp_Turn_FL.glb-0cef24ff92a2039fda59bd1dbf96dc8e.md5",
+     "size": 91,
+     "sha256": "2a604fef1c88a802a2540d86754ece49797bec092550b16391fd85cbe11de91f"
+    },
+    {
+     "path": ".import/Lamp_Turn_FL.glb-0cef24ff92a2039fda59bd1dbf96dc8e.scn",
+     "size": 42108,
+     "sha256": "56ad703a1770c249b6104a97e5899276e4d67dfdbbab9cdf6381e53b2d67e262"
+    },
+    {
+     "path": ".import/Lamp_Turn_FR.glb-14da9593bb47b6ac89a46fecebc336fd.md5",
+     "size": 91,
+     "sha256": "50ab1b54c72f0abd5ed9b976cd9d5f97a451a22164ed67f554148145a66f6bf8"
+    },
+    {
+     "path": ".import/Lamp_Turn_FR.glb-14da9593bb47b6ac89a46fecebc336fd.scn",
+     "size": 42108,
+     "sha256": "af2fc419b4fcb9381da87efb0df89f37024eec5c514eaa65c4860f6bd40937a8"
+    },
+    {
+     "path": ".import/Lamp_Turn_RL.glb-3629aea46b1a6f44f85b149a9812cdd8.md5",
+     "size": 91,
+     "sha256": "bcced92fef3c3a00640d4781c780d918b9c586f82610b049a2b0c84644419e16"
+    },
+    {
+     "path": ".import/Lamp_Turn_RL.glb-3629aea46b1a6f44f85b149a9812cdd8.scn",
+     "size": 38112,
+     "sha256": "12a933c199028654b54b386db9a09c00726261c227be9f62f893454c23d9a7cd"
+    },
+    {
+     "path": ".import/Lamp_Turn_RR.glb-2862b527b04ac2fbfe173bf1faa0f6e4.md5",
+     "size": 91,
+     "sha256": "0f790da3d13cfe4403cb42fd75609805640fb5872b1a13852d8a5c048158dc79"
+    },
+    {
+     "path": ".import/Lamp_Turn_RR.glb-2862b527b04ac2fbfe173bf1faa0f6e4.scn",
+     "size": 38068,
+     "sha256": "5ba0a2891821b47898913405b6cafb027df0ca992c4b63c681b5904e7b4533e9"
+    },
+    {
+     "path": ".import/Trunk.glb-a227482de58e7e2a9c5a986eab3ad338.md5",
+     "size": 91,
+     "sha256": "35e0ca84657051c0a10dea06e301bc718a00c4d84f9db7f56b9129709317d713"
+    },
+    {
+     "path": ".import/Trunk.glb-a227482de58e7e2a9c5a986eab3ad338.scn",
+     "size": 599567,
+     "sha256": "236f0d2c0a0a3f35c2e084239efd749411e03ad304c13f4d0101390503fbcfc4"
+    },
+    {
+     "path": ".import/Wheel_LF.glb-8c51b98a35477dcda7874f474b2e8cb1.md5",
+     "size": 91,
+     "sha256": "49af4d76d4a673e48804de3300860e67344f6060f50b78c6e1636ba352a92f5f"
+    },
+    {
+     "path": ".import/Wheel_LF.glb-8c51b98a35477dcda7874f474b2e8cb1.scn",
+     "size": 266897,
+     "sha256": "fb8513df65536ecd270cf7e807706f81ac54e13aaa87a66e4d24500221a97fc2"
+    },
+    {
+     "path": ".import/Wheel_LR.glb-b7786929d9b5ff98dfa92bbe4416b0a2.md5",
+     "size": 91,
+     "sha256": "9cfc92d1d28b6bfb6028871aec8994cbab790ae96522cecd6793cd951a3737dc"
+    },
+    {
+     "path": ".import/Wheel_LR.glb-b7786929d9b5ff98dfa92bbe4416b0a2.scn",
+     "size": 275241,
+     "sha256": "44a7ba82e17ff8b0692b6422f95de2acc05c5e895a66e3df63c2d575ce8164c4"
+    },
+    {
+     "path": ".import/Wheel_RF.glb-1348a49efc8e56eb8573d8fba417745c.md5",
+     "size": 91,
+     "sha256": "886373c4610d3f0ce659bcf619f9a638d33abffe3b022e454ef3404b8380d048"
+    },
+    {
+     "path": ".import/Wheel_RF.glb-1348a49efc8e56eb8573d8fba417745c.scn",
+     "size": 266801,
+     "sha256": "296b0af86ede7c26e122874a8f54632a92dec6ad635194debb181779020f0b47"
+    },
+    {
+     "path": ".import/Wheel_RR.glb-57b2e6cc9a205f56d665c9536432328c.md5",
+     "size": 91,
+     "sha256": "91197078fdff73a72512dcc572d64646f2baa004c6467d7ec958dfeae0846fe4"
+    },
+    {
+     "path": ".import/Wheel_RR.glb-57b2e6cc9a205f56d665c9536432328c.scn",
+     "size": 274953,
+     "sha256": "d20ad621820fa79c5bdd0b2676d3b15844e70995e1f4f0ce32aa4be489fd9e20"
+    },
+    {
+     "path": ".import/Window_LF.glb-a45e7968f7eecb89c55333e5bb397cd5.md5",
+     "size": 91,
+     "sha256": "5930fc0291755e0a517a9e277ecf28cca8759cc1f1be85a24e6117f9f095709b"
+    },
+    {
+     "path": ".import/Window_LF.glb-a45e7968f7eecb89c55333e5bb397cd5.scn",
+     "size": 8263,
+     "sha256": "28cd15d871a026a8153f666ccf74e5cb322b2290b4a183c8026a16ffe0c972a9"
+    },
+    {
+     "path": ".import/Window_LR.glb-fd60af438cea6f3efc75d6bb21399459.md5",
+     "size": 91,
+     "sha256": "b0e5c7040c658a69774ed399ccc9c0a009f7fd2d60164d1022f55fa9e905abc9"
+    },
+    {
+     "path": ".import/Window_LR.glb-fd60af438cea6f3efc75d6bb21399459.scn",
+     "size": 2491,
+     "sha256": "aec88589b0a4819d3c966d943e25dbe3e36e29b95b7f8d7ea7c1111ee31b880c"
+    },
+    {
+     "path": ".import/Window_RF.glb-303099fb71bcfc4dbe6ee0815252a750.md5",
+     "size": 91,
+     "sha256": "717758d744b2d70ecaa0b61e81b74dfa8eda953a69386f3514dbdd54cbd968e2"
+    },
+    {
+     "path": ".import/Window_RF.glb-303099fb71bcfc4dbe6ee0815252a750.scn",
+     "size": 8263,
+     "sha256": "38d4ef888edc0c98f06019f5b95dae017bc42e871db1d912474dbb3016ff3705"
+    },
+    {
+     "path": ".import/Window_RR.glb-5a442092267ae5dd5517f17fdae8efec.md5",
+     "size": 91,
+     "sha256": "20f4ff3e7e22f9baaf36c4e4279dc1f1b198115b35c2c0e1906fac370dfc9543"
+    },
+    {
+     "path": ".import/Window_RR.glb-5a442092267ae5dd5517f17fdae8efec.scn",
+     "size": 2491,
+     "sha256": "c7fe9228c20091aa420311d8b68b565f65f085932ef44ab5d2f70fb1b2aed10e"
+    },
+    {
+     "path": "Ego/U9/BlackTop.material",
+     "size": 1613,
+     "sha256": "6780bccc3b8651d5efb39ee734a0a3421272f285ed43eb02102830310251bfd8"
+    },
+    {
+     "path": "Ego/U9/Body.glb",
+     "size": 3388096,
+     "sha256": "f61ee7d30606d8df3ca057345b86b0da5bccc1956a94e9b32c242f61b441513a"
+    },
+    {
+     "path": "Ego/U9/Body.glb.import",
+     "size": 31764,
+     "sha256": "e785b5a8bc6177c41aa87fc1756e10e35b0824596526f8165fdb35be33abf135"
+    },
+    {
+     "path": "Ego/U9/Brake.material",
+     "size": 198588,
+     "sha256": "ffcac8466052fe3fd1651d8fe2a89ae4ba2c808f5c2dfcd33ec4fe90976493be"
+    },
+    {
+     "path": "Ego/U9/Carbon.material",
+     "size": 51122,
+     "sha256": "d112879053be955b8cfd6d148c9b037249e8e0278f89e4be5f779fb878c4bb14"
+    },
+    {
+     "path": "Ego/U9/Carpaint.material",
+     "size": 1637,
+     "sha256": "2fbe78824fa2c31b74270bf8994aaaf056521c6e36e97784011905857aec885a"
+    },
+    {
+     "path": "Ego/U9/Chassis.material",
+     "size": 1623,
+     "sha256": "dd6116ac57c6ba5be75537bcc991b3b4cf921641b30cd0a5c160ae56d05b262d"
+    },
+    {
+     "path": "Ego/U9/Details.material",
+     "size": 788416,
+     "sha256": "b369372ec5c16f64dce411dc93dec763cc15dbe08f7159db976899003d6c7174"
+    },
+    {
+     "path": "Ego/U9/Door_LF.glb",
+     "size": 357556,
+     "sha256": "bab7b8b3553864c5a3a2e2a7bd4daed33b0a42d03ce7270fbccb180babe71865"
+    },
+    {
+     "path": "Ego/U9/Door_LF.glb.import",
+     "size": 31772,
+     "sha256": "600c5b4be5190d97978dbaa8873a5ba918b7288a3c9adc942ea072dcf42bca0b"
+    },
+    {
+     "path": "Ego/U9/Door_LR.glb",
+     "size": 321400,
+     "sha256": "48f47d8b3f49a8f2a94671e65f00c8a759e3ca3a17e0f9ec5fb01581d1bd27e8"
+    },
+    {
+     "path": "Ego/U9/Door_LR.glb.import",
+     "size": 31772,
+     "sha256": "ad389649d9434609304446cd3a5e72053ba58def57a50a2a9690d4753a0bdbfe"
+    },
+    {
+     "path": "Ego/U9/Door_RF.glb",
+     "size": 357584,
+     "sha256": "ab7909ac0e7c1652f3c26bd350400df54f7f684b5717c970ea2a95b3dbbbd5a8"
+    },
+    {
+     "path": "Ego/U9/Door_RF.glb.import",
+     "size": 31772,
+     "sha256": "f4832e78d7f5cc0952246e57f8a158b0e6d5fafefecbc01d669fcfd2467b894e"
+    },
+    {
+     "path": "Ego/U9/Door_RR.glb",
+     "size": 322988,
+     "sha256": "3e63af04527ed7576bf75ebd8d8f0bce377535228392aa3958b28e7f37dcfa65"
+    },
+    {
+     "path": "Ego/U9/Door_RR.glb.import",
+     "size": 31772,
+     "sha256": "e18a3e7a14273d12dbe0ab1336c460ae5db6f4765f2f0aae010afd868af73350"
+    },
+    {
+     "path": "Ego/U9/Glass.material",
+     "size": 1619,
+     "sha256": "856d7b62a756b363fe8b1f85baa8845b30fa1003ca8adc8b92b29e46189748ec"
+    },
+    {
+     "path": "Ego/U9/Grid.material",
+     "size": 395182,
+     "sha256": "5ae25b11dd7846ea78beedaea0a94a31dcd3ad1a62087ce11a732513b2ef44be"
+    },
+    {
+     "path": "Ego/U9/Hood.glb",
+     "size": 363244,
+     "sha256": "a6a1dd5112e9902ce9383963e0d29d18958e60bcb2a3f403dc48458d175f0d22"
+    },
+    {
+     "path": "Ego/U9/Hood.glb.import",
+     "size": 31763,
+     "sha256": "ab2c290c5af5f837a5401c1508b78923e29d511937073cd70d615938615e79f1"
+    },
+    {
+     "path": "Ego/U9/Hub.material",
+     "size": 1627,
+     "sha256": "32c8d3cbe7da9d77da6b0e6d15a004bbba999de981e8b6b8b7e26da4015400dc"
+    },
+    {
+     "path": "Ego/U9/Interior.material",
+     "size": 1625,
+     "sha256": "1137d75365cef3798155e2186a4b9f25107ac1e103a0ab1deffb408dfcddcc27"
+    },
+    {
+     "path": "Ego/U9/LICENSE-CC-BY-NC-SA.txt",
+     "size": 766,
+     "sha256": "af2f0f941d719d57ba1c980e706e7a271baed7a2f69002c04a769caf6607ba5c"
+    },
+    {
+     "path": "Ego/U9/Lamp_Brake_C.glb",
+     "size": 81044,
+     "sha256": "ab391e04293857aaf522bf30e8bee7f207538ed95e7d81424265cfc9c79e1fce"
+    },
+    {
+     "path": "Ego/U9/Lamp_Brake_C.glb.import",
+     "size": 31787,
+     "sha256": "0cde621da9a81b854728a9a2f818f03ad56c62414d53bbb84bbcaab384f2177e"
+    },
+    {
+     "path": "Ego/U9/Lamp_Brake_C.material",
+     "size": 1789,
+     "sha256": "e6772cad6962a587610a3f29a3207ad8cb13173df7a1c468c297f2c735aa62ec"
+    },
+    {
+     "path": "Ego/U9/Lamp_Brake_L.glb",
+     "size": 60444,
+     "sha256": "1dc82d6f0bdb68acc98346f621fc55134b590e7aa7efa95dfbd92d7303c5fc95"
+    },
+    {
+     "path": "Ego/U9/Lamp_Brake_L.glb.import",
+     "size": 31787,
+     "sha256": "eb3c7b6fe00e6566f821ca46042d040e25f247457a61ceae2df4abdbb96b5f96"
+    },
+    {
+     "path": "Ego/U9/Lamp_Brake_L.material",
+     "size": 1789,
+     "sha256": "80aa5829a91569dc690aa764ff31423c58dd13534aef5d8e452c4c92c983ba00"
+    },
+    {
+     "path": "Ego/U9/Lamp_Brake_R.glb",
+     "size": 60368,
+     "sha256": "8a88a87de7e5c2d027d2f819e72101724d4dca2585057d290b2bf5664de844f5"
+    },
+    {
+     "path": "Ego/U9/Lamp_Brake_R.glb.import",
+     "size": 31787,
+     "sha256": "235aaf64cf756f4a17a560e6d4e8211c2b0ce0a4d6d0b09ebe05c0ee7c651e57"
+    },
+    {
+     "path": "Ego/U9/Lamp_Brake_R.material",
+     "size": 1789,
+     "sha256": "53dccdb62f48a565c36995f67c40dd5c468b57237496e317024914fb70f00eb2"
+    },
+    {
+     "path": "Ego/U9/Lamp_DRL.glb",
+     "size": 132420,
+     "sha256": "29adf022493ba735eb18c0e4b9b0ec7208a0764945dfe5df800abbe18c90ce23"
+    },
+    {
+     "path": "Ego/U9/Lamp_DRL.glb.import",
+     "size": 31775,
+     "sha256": "e9283ed3aeef5b2b9ef1b84c7d58161831d214aa4265a5b963727b6142469bc8"
+    },
+    {
+     "path": "Ego/U9/Lamp_DRL.material",
+     "size": 1781,
+     "sha256": "3c82e672eea983daa46c4630ffc3e9ecebe86ff46a52ffffd59e7fb00ba7ec5c"
+    },
+    {
+     "path": "Ego/U9/Lamp_Fog_F.glb",
+     "size": 53900,
+     "sha256": "6e09eb6221ad8f42fb7eeb42a42dc558f662e44a31d2fd7cd0ca6930b71cc6f5"
+    },
+    {
+     "path": "Ego/U9/Lamp_Fog_F.glb.import",
+     "size": 31781,
+     "sha256": "5bc3a84a3255e4079627d08012b38d47733df31488e6e919b34a370e5ec9bb77"
+    },
+    {
+     "path": "Ego/U9/Lamp_Fog_F.material",
+     "size": 1785,
+     "sha256": "185e2b3c049a0ab301150095f200d1115602c38f8939f8661d4c7facafd5886c"
+    },
+    {
+     "path": "Ego/U9/Lamp_Fog_R.glb",
+     "size": 33156,
+     "sha256": "082a6f624c5d14fccf02f158735f531d45bdc31daee336ad925e6be1d35c6f07"
+    },
+    {
+     "path": "Ego/U9/Lamp_Fog_R.glb.import",
+     "size": 31781,
+     "sha256": "0a9324e614d904534d1b8a415543f74df0132c9f76afab1b1ca3bc77a7010f4e"
+    },
+    {
+     "path": "Ego/U9/Lamp_Fog_R.material",
+     "size": 1785,
+     "sha256": "6ebc6059d3d2cef41f1e5f702cb2d1d7a52e4b4b626f9fa4a03dc49f0d4532bb"
+    },
+    {
+     "path": "Ego/U9/Lamp_Reverse.glb",
+     "size": 49736,
+     "sha256": "9bec0a136ababbd42fdd8d44967857021d49c3462e1e09ec41914f7f0f9059a0"
+    },
+    {
+     "path": "Ego/U9/Lamp_Reverse.glb.import",
+     "size": 31787,
+     "sha256": "53a674c838b629927bddff71ae6984cb3ca1e4b549f9383746900da95abf3f39"
+    },
+    {
+     "path": "Ego/U9/Lamp_Reverse.material",
+     "size": 1789,
+     "sha256": "5b44c537b5d266f97a32965aa072df1e9a07d0dce2e4a753d399e62e1f3f62a3"
+    },
+    {
+     "path": "Ego/U9/Lamp_Tail.glb",
+     "size": 119248,
+     "sha256": "88918bf6a879ad40be91e193eddab8ff650efccf644bdc611adefbab32202cff"
+    },
+    {
+     "path": "Ego/U9/Lamp_Tail.glb.import",
+     "size": 31778,
+     "sha256": "9fc9ccc7eb54d12900a360c00805067ca0c6638754a4ac9b10f521184267aeb3"
+    },
+    {
+     "path": "Ego/U9/Lamp_Tail.material",
+     "size": 1783,
+     "sha256": "0d8fdbe963bcc239f33f6db9a049e2065ff23e82920d77de3ce2db8bd68c98c8"
+    },
+    {
+     "path": "Ego/U9/Lamp_Turn_FL.glb",
+     "size": 66804,
+     "sha256": "3a2cd1e45bce4545c3c3240e3a83fc51085535c2088314d1942bb5491b2a7243"
+    },
+    {
+     "path": "Ego/U9/Lamp_Turn_FL.glb.import",
+     "size": 31787,
+     "sha256": "8178daff2ee7b9b07815df5b6800bfd99a0f255358bd89ec272df69223f19137"
+    },
+    {
+     "path": "Ego/U9/Lamp_Turn_FL.material",
+     "size": 1789,
+     "sha256": "34dc4f4c17c57a2f866743ef1efa2a0365ff2a99fe7f181df7fa0ee2078a1a32"
+    },
+    {
+     "path": "Ego/U9/Lamp_Turn_FR.glb",
+     "size": 66800,
+     "sha256": "df5792e1275c929881cd348eaa6e6212f3f757487ccae1b6be6a584aaa587722"
+    },
+    {
+     "path": "Ego/U9/Lamp_Turn_FR.glb.import",
+     "size": 31787,
+     "sha256": "4928d7f4f68f160ac07500b06bc98124491a228f4fb05b71b1524af4dee46eac"
+    },
+    {
+     "path": "Ego/U9/Lamp_Turn_FR.material",
+     "size": 1789,
+     "sha256": "f548506ccb5fa3f27af036138f60fa155d0155b628648d30501fa2e9ba87db0f"
+    },
+    {
+     "path": "Ego/U9/Lamp_Turn_RL.glb",
+     "size": 60444,
+     "sha256": "11217965db647bfa2b21303e2b6aabc42c0a49d0f8a8e0e633ec989365527af1"
+    },
+    {
+     "path": "Ego/U9/Lamp_Turn_RL.glb.import",
+     "size": 31787,
+     "sha256": "c4530b662dcb4a59f1385edc8b402e8ca04b1127d34db9209580177ef06bfdc9"
+    },
+    {
+     "path": "Ego/U9/Lamp_Turn_RL.material",
+     "size": 1789,
+     "sha256": "5bebd10c4939541a06cb360528bcdf5a128f9a20900d1c1a80be0ec731b8a796"
+    },
+    {
+     "path": "Ego/U9/Lamp_Turn_RR.glb",
+     "size": 60368,
+     "sha256": "492c69cc3fae577bee1f769cced1bb99f194e70f355ba11f960cbf7ba769e699"
+    },
+    {
+     "path": "Ego/U9/Lamp_Turn_RR.glb.import",
+     "size": 31787,
+     "sha256": "36d7e19127973be59231e70d0903e163c147969be7a4a5d5f4ee8243c16a4a6a"
+    },
+    {
+     "path": "Ego/U9/Lamp_Turn_RR.material",
+     "size": 1789,
+     "sha256": "3383f67f62827f672b8531f4419a621447042949667915a955889a9fe5fd8e75"
+    },
+    {
+     "path": "Ego/U9/Lights.material",
+     "size": 788402,
+     "sha256": "bbb88a87ad8be669a71f6a1146f23c1a42cbfac357340463f7c459efc9b40e61"
+    },
+    {
+     "path": "Ego/U9/Spoke.material",
+     "size": 1631,
+     "sha256": "50a66459cf4eb0a035494ea6eb90503277cec0fb1b6e6a19da7fff4ad6f7ada1"
+    },
+    {
+     "path": "Ego/U9/Tire.material",
+     "size": 198574,
+     "sha256": "fdc311d7d79e3e481c5436ee206b59dac42c1d89e4ef2e11a0edaa00a066d7d0"
+    },
+    {
+     "path": "Ego/U9/Trunk.glb",
+     "size": 1540424,
+     "sha256": "e181548425748aaa4ba574172c6d55d8a13cecc41bcff2bdbef1c70c38671615"
+    },
+    {
+     "path": "Ego/U9/Trunk.glb.import",
+     "size": 31766,
+     "sha256": "b9771c98c2e41d3c785809803b65960a1d653f4e85c6f09a7aa38253d6801b6d"
+    },
+    {
+     "path": "Ego/U9/U9_Empty.mesh",
+     "size": 685,
+     "sha256": "b7ecaa2e5adef7cdea4b99a55b52f934cbfb9eddb216f7313bcfbf7968b711a1"
+    },
+    {
+     "path": "Ego/U9/U9_Empty.tscn",
+     "size": 58,
+     "sha256": "d20499223e77446cd3b75d88602bbfd0ce106c9376bd1f22b1539e42519394e1"
+    },
+    {
+     "path": "Ego/U9/U9_Hidden.material",
+     "size": 702,
+     "sha256": "17535a5fec6c99c4940aeca0aedfb1a01ae01af6f9f1dcdb2d3219773209b504"
+    },
+    {
+     "path": "Ego/U9/Wheel_LF.glb",
+     "size": 474840,
+     "sha256": "c218b5b75be2feb21f6677a143b6d76fd2dcbd9ad10903e2b311977761a7bcdd"
+    },
+    {
+     "path": "Ego/U9/Wheel_LF.glb.import",
+     "size": 31776,
+     "sha256": "b2cf84650552f074e05bbc8d5828d9935c30930f2c383e14daf29f417a69287e"
+    },
+    {
+     "path": "Ego/U9/Wheel_LR.glb",
+     "size": 481292,
+     "sha256": "dd24beebfbf328ead26bfc450d217c51427fa96332d1d9e70a1401e29d76c8aa"
+    },
+    {
+     "path": "Ego/U9/Wheel_LR.glb.import",
+     "size": 31776,
+     "sha256": "10a1ff099c3f00302cf1f68cb71211abd48a2704c74d0196a4d55a5f0e1aaa7b"
+    },
+    {
+     "path": "Ego/U9/Wheel_RF.glb",
+     "size": 474776,
+     "sha256": "a0724244a8ac2f6adf6af4a985840c903427e24c19035ce33fe671999e8fd4d4"
+    },
+    {
+     "path": "Ego/U9/Wheel_RF.glb.import",
+     "size": 31776,
+     "sha256": "4e343642382f1f79b289e8b7d941d24a02da6491db9f4b48f67a478440e46d7e"
+    },
+    {
+     "path": "Ego/U9/Wheel_RR.glb",
+     "size": 481096,
+     "sha256": "326915d9bafef7743f28f89ab13b9f88f3787fd17ad511b7a4ab433c1afcaef9"
+    },
+    {
+     "path": "Ego/U9/Wheel_RR.glb.import",
+     "size": 31776,
+     "sha256": "cb49305e337e6b35c2731e8aa3c796e67a9b510b689c4a5958b76b3c40b6491e"
+    },
+    {
+     "path": "Ego/U9/Window_LF.glb",
+     "size": 12028,
+     "sha256": "350e96cc9247bb5d2d3ec83f42e8a1faa8fc6a85e9c729c49128168fd31fd068"
+    },
+    {
+     "path": "Ego/U9/Window_LF.glb.import",
+     "size": 31778,
+     "sha256": "3c2d2301c6fe49d4fd243823d52c24352f36bf86c990c78427c4bb35329e6f22"
+    },
+    {
+     "path": "Ego/U9/Window_LR.glb",
+     "size": 3400,
+     "sha256": "222fdc9460cefb0aab901634aa2c9aac2b7fc88fd2dd887d5ed6b6524faf2e17"
+    },
+    {
+     "path": "Ego/U9/Window_LR.glb.import",
+     "size": 31778,
+     "sha256": "350621e872b13712fc8ca25359f6cf3421601f13116663fa7ad2cf0664cbe103"
+    },
+    {
+     "path": "Ego/U9/Window_RF.glb",
+     "size": 12028,
+     "sha256": "7cf89c4f881963b558d7314b36a267ee35ea84133c1937180d2190c5db1af82a"
+    },
+    {
+     "path": "Ego/U9/Window_RF.glb.import",
+     "size": 31778,
+     "sha256": "861dccd24fb0f180793207cddcd86708a97c09726a972f8677163b7689b1d7f8"
+    },
+    {
+     "path": "Ego/U9/Window_RR.glb",
+     "size": 3404,
+     "sha256": "62b4411435fea0fc29a8f477bdeff5d22850b719d74546c981f32359eb5155d9"
+    },
+    {
+     "path": "Ego/U9/Window_RR.glb.import",
+     "size": 31778,
+     "sha256": "be2f96665805a583838c92a49afbb2352717a4af558edd543de206d16a4cd35a"
+    },
+    {
+     "path": "Ego/Y/Model_Y_High.tscn",
+     "size": 63870,
+     "sha256": "50c12d60760119d0173cb9b55501d5e50e1b7dcd6f0c2f0121f6517c92aa7f84"
+    }
+   ]
   }
  ]
 }
