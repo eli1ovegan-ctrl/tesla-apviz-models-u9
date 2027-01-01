@@ -4,10 +4,10 @@
   {
    "id": "u9red",
    "name": "仰望 U9 红色",
-   "version": "1.0",
+   "version": "1.1",
    "author": "gan",
    "description": "红色仰望 U9（Model Y 适配）。开门/开盖/车窗同步，刹车灯/转向/日行/倒车/雾灯信号同步，车轮转向滚动联动。",
-   "changes": "首版订阅差分包，基线 300.12 原厂包。",
+   "changes": "补预览图与needs清单，修复管理器暂无预览。",
    "requires": {
     "cars": [
      "MODEL_Y"
@@ -704,15 +704,109 @@
      "size": 63870,
      "sha256": "50c12d60760119d0173cb9b55501d5e50e1b7dcd6f0c2f0121f6517c92aa7f84"
     }
-   ]
+   ],
+   "needs": [
+    "Ego/3/Illumination.material",
+    "Ego/3/Illumination_Global.material",
+    "Ego/3/Lights.material",
+    "Ego/Brakes/Brakes_Perf_F.tscn",
+    "Ego/Brakes/Brakes_Perf_R.tscn",
+    "Ego/Brakes/Brakes_Std_F.tscn",
+    "Ego/Brakes/Brakes_Std_R.tscn",
+    "Ego/Y/Chargeport.material",
+    "Ego/Y/Exterior.material",
+    "Ego/Y/Exterior_Fade.material",
+    "Ego/Y/Glass_Fade_Skybox.material",
+    "Ego/Y/Glass_Interior.material",
+    "Ego/Y/Glass_Interior_Fade.material",
+    "Ego/Y/Glass_Interior_Tinted.material",
+    "Ego/Y/Glass_Interior_Tinted_Fade.material",
+    "Ego/Y/Glass_Lights.material",
+    "Ego/Y/Glass_Skybox.material",
+    "Ego/Y/Glass_Tinted_Fade_Skybox.material",
+    "Ego/Y/Glass_Tinted_Skybox.material",
+    "Ego/Y/Ground_Plane.material",
+    "Ego/Y/Headlights_Projection.material",
+    "Ego/Y/Illumination.material",
+    "Ego/Y/Illumination_Global.material",
+    "Ego/Y/Interior_Black.material",
+    "Ego/Y/Interior_Fade.material",
+    "Ego/Y/Light_Fade.material",
+    "Ego/Y/Light_Fade_Global.material",
+    "Ego/Y/Light_Global.material",
+    "Ego/Y/Lights.material",
+    "Ego/Y/PaintSkybox.material",
+    "Ego/Y/Paint_Fade.material",
+    "Ego/Y/Paint_Rough.material",
+    "Ego/Y/Plates.material",
+    "Ego/Y/Screen_Night.material",
+    "Ego/Y/Screen_Night_RHD.material",
+    "Ego/Y/Spoiler.material",
+    "Ego/Y/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear.material"
+   ],
+   "preview": {
+    "spin": [
+     {
+      "path": "models/u9red/preview/shot_front.jpg",
+      "size": 121106,
+      "sha256": "b0253ee85b74dddec83b55060033a0b36c57deab4ccb4ed10077e7239d4c82e8"
+     },
+     {
+      "path": "models/u9red/preview/shot_side.jpg",
+      "size": 106523,
+      "sha256": "a9b005f800f80fe8e061a002585e5a0f9acddc72f0c12de1baa2ef21193d41df"
+     },
+     {
+      "path": "models/u9red/preview/shot_rear.jpg",
+      "size": 129037,
+      "sha256": "7edfcecbf0d129964be069837b532822a3268b6cf6950ed7396c809501d05122"
+     },
+     {
+      "path": "models/u9red/preview/shot_side.jpg",
+      "size": 106523,
+      "sha256": "a9b005f800f80fe8e061a002585e5a0f9acddc72f0c12de1baa2ef21193d41df"
+     }
+    ],
+    "shots": [
+     {
+      "title": "前45",
+      "path": "models/u9red/preview/shot_front.jpg",
+      "size": 121106,
+      "sha256": "b0253ee85b74dddec83b55060033a0b36c57deab4ccb4ed10077e7239d4c82e8"
+     },
+     {
+      "title": "后45",
+      "path": "models/u9red/preview/shot_rear.jpg",
+      "size": 129037,
+      "sha256": "7edfcecbf0d129964be069837b532822a3268b6cf6950ed7396c809501d05122"
+     },
+     {
+      "title": "侧面",
+      "path": "models/u9red/preview/shot_side.jpg",
+      "size": 106523,
+      "sha256": "a9b005f800f80fe8e061a002585e5a0f9acddc72f0c12de1baa2ef21193d41df"
+     },
+     {
+      "title": "开门开盖",
+      "path": "models/u9red/preview/shot_open.jpg",
+      "size": 160892,
+      "sha256": "f91e9b51d148b33fd72f7c20aa9b0e49b049410a2816edee3940d0c72cb3564e"
+     }
+    ]
+   },
+   "download_size": 16909738
   },
   {
    "id": "u9redblack",
    "name": "仰望 U9 红黑",
-   "version": "1.1",
+   "version": "1.2",
    "author": "gan",
    "description": "红色仰望 U9 黑顶配色（Model Y 适配）：深金属红车身、黑色车顶/后甲板/尾翼、黑轮毂银边。开门/开盖/车窗同步，刹车灯/转向/日行/倒车/雾灯信号同步，车轮转向滚动联动。",
-   "changes": "修黑色侵染车身：侧围/C柱全红，黑只留车顶/后甲板/尾翼/玻璃。",
+   "changes": "补预览图与needs清单，修复管理器暂无预览。",
    "requires": {
     "cars": [
      "MODEL_Y"
@@ -1414,7 +1508,101 @@
      "size": 63870,
      "sha256": "50c12d60760119d0173cb9b55501d5e50e1b7dcd6f0c2f0121f6517c92aa7f84"
     }
-   ]
+   ],
+   "needs": [
+    "Ego/3/Illumination.material",
+    "Ego/3/Illumination_Global.material",
+    "Ego/3/Lights.material",
+    "Ego/Brakes/Brakes_Perf_F.tscn",
+    "Ego/Brakes/Brakes_Perf_R.tscn",
+    "Ego/Brakes/Brakes_Std_F.tscn",
+    "Ego/Brakes/Brakes_Std_R.tscn",
+    "Ego/Y/Chargeport.material",
+    "Ego/Y/Exterior.material",
+    "Ego/Y/Exterior_Fade.material",
+    "Ego/Y/Glass_Fade_Skybox.material",
+    "Ego/Y/Glass_Interior.material",
+    "Ego/Y/Glass_Interior_Fade.material",
+    "Ego/Y/Glass_Interior_Tinted.material",
+    "Ego/Y/Glass_Interior_Tinted_Fade.material",
+    "Ego/Y/Glass_Lights.material",
+    "Ego/Y/Glass_Skybox.material",
+    "Ego/Y/Glass_Tinted_Fade_Skybox.material",
+    "Ego/Y/Glass_Tinted_Skybox.material",
+    "Ego/Y/Ground_Plane.material",
+    "Ego/Y/Headlights_Projection.material",
+    "Ego/Y/Illumination.material",
+    "Ego/Y/Illumination_Global.material",
+    "Ego/Y/Interior_Black.material",
+    "Ego/Y/Interior_Fade.material",
+    "Ego/Y/Light_Fade.material",
+    "Ego/Y/Light_Fade_Global.material",
+    "Ego/Y/Light_Global.material",
+    "Ego/Y/Lights.material",
+    "Ego/Y/PaintSkybox.material",
+    "Ego/Y/Paint_Fade.material",
+    "Ego/Y/Paint_Rough.material",
+    "Ego/Y/Plates.material",
+    "Ego/Y/Screen_Night.material",
+    "Ego/Y/Screen_Night_RHD.material",
+    "Ego/Y/Spoiler.material",
+    "Ego/Y/Stoplights_Projection.material",
+    "misc_geom/Plate_Viewport.tscn",
+    "mobile/materials/airflow.material",
+    "mobile/materials/defrost_front.material",
+    "mobile/materials/defrost_rear.material"
+   ],
+   "preview": {
+    "spin": [
+     {
+      "path": "models/u9redblack/preview/shot_front.jpg",
+      "size": 166526,
+      "sha256": "aae19ce81670a89b715f630824d13600bde382699549fad2642da6628fabfe6a"
+     },
+     {
+      "path": "models/u9redblack/preview/shot_side.jpg",
+      "size": 166526,
+      "sha256": "aae19ce81670a89b715f630824d13600bde382699549fad2642da6628fabfe6a"
+     },
+     {
+      "path": "models/u9redblack/preview/shot_rear.jpg",
+      "size": 141809,
+      "sha256": "c8331a5856f79da6c2004d9e116b4a6b1c167e37da6b47e3797770ae22118710"
+     },
+     {
+      "path": "models/u9redblack/preview/shot_side.jpg",
+      "size": 166526,
+      "sha256": "aae19ce81670a89b715f630824d13600bde382699549fad2642da6628fabfe6a"
+     }
+    ],
+    "shots": [
+     {
+      "title": "前45",
+      "path": "models/u9redblack/preview/shot_front.jpg",
+      "size": 166526,
+      "sha256": "aae19ce81670a89b715f630824d13600bde382699549fad2642da6628fabfe6a"
+     },
+     {
+      "title": "后45",
+      "path": "models/u9redblack/preview/shot_rear.jpg",
+      "size": 141809,
+      "sha256": "c8331a5856f79da6c2004d9e116b4a6b1c167e37da6b47e3797770ae22118710"
+     },
+     {
+      "title": "侧面",
+      "path": "models/u9redblack/preview/shot_side.jpg",
+      "size": 166526,
+      "sha256": "aae19ce81670a89b715f630824d13600bde382699549fad2642da6628fabfe6a"
+     },
+     {
+      "title": "开门开盖",
+      "path": "models/u9redblack/preview/shot_open.jpg",
+      "size": 158180,
+      "sha256": "b6bc1b4f2d67bf1f4f3b5d6dafac675fb2a925d06729c22e9af9a5ac936e75ce"
+     }
+    ]
+   },
+   "download_size": 19971459
   }
  ]
 }
