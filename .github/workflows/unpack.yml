@@ -1,0 +1,29 @@
+name: unpack-u9
+on:
+  push:
+    paths:
+      - ".github/workflows/unpack.yml"
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode and unpack subscription package
+        run: |
+          cat .unpack/part-* | base64 -d > /tmp/u9-subscription.zip
+          echo "30cf4b50df945a06d7d5f80be2aca93f2e34a63f317ad4e6b8b87681f2560e1f  /tmp/u9-subscription.zip" | sha256sum -c -
+          rm -rf models apviz.json README.md u9-subscription
+          unzip -q -o /tmp/u9-subscription.zip
+          cp -a u9-subscription/. .
+          rm -rf u9-subscription
+          rm -rf .unpack .github/workflows/unpack.yml
+          find . -path ./.git -prune -o -type f -print | wc -l
+      - name: Commit unpacked files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish U9 subscription models (u9red + u9redblack)"
+          git push
