@@ -1,4 +1,4 @@
-[gd_scene load_steps=180 format=2]
+[gd_scene load_steps=177 format=2]
 
 [ext_resource path="res://Ego/Y/Objects/Brake_Lights_Center.obj" type="ArrayMesh" id=1]
 [ext_resource path="res://Ego/Y/Objects/Brake_Lights_Left.obj" type="ArrayMesh" id=2]
@@ -677,16 +677,6 @@ extents = Vector3( 0.2, 0.2, 0.1 )
 [ext_resource path="res://Ego/U9/Window_LR.glb" type="PackedScene" id=128]
 [ext_resource path="res://Ego/U9/Window_RF.glb" type="PackedScene" id=129]
 [ext_resource path="res://Ego/U9/Window_RR.glb" type="PackedScene" id=130]
-
-[sub_resource type="Shader" id=200]
-code = "shader_type canvas_item;\nvoid fragment(){ vec2 px=SCREEN_PIXEL_SIZE; vec4 cc=texture(SCREEN_TEXTURE,SCREEN_UV); vec3 n=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(0,-px.y)).rgb; vec3 s=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(0,px.y)).rgb; vec3 w=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(-px.x,0)).rgb; vec3 e=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(px.x,0)).rgb; vec3 avg=(n+s+w+e)*0.25; float lc=dot(cc.rgb,vec3(0.299,0.587,0.114)); float la=dot(avg,vec3(0.299,0.587,0.114)); float blend=clamp(abs(lc-la)*4.0,0.0,0.8); COLOR=vec4(mix(cc.rgb,avg,blend*0.85),cc.a); }"
-
-[sub_resource type="ShaderMaterial" id=201]
-shader = SubResource( 200 )
-
-[ext_resource path="res://Ego/U9/U9_Empty.mesh" type="ArrayMesh" id=140]
-[ext_resource path="res://Ego/U9/U9_Hidden.material" type="Material" id=141]
-[ext_resource path="res://Ego/U9/U9_Empty.tscn" type="PackedScene" id=142]
 [ext_resource path="res://Ego/U9/Lamp_DRL.glb" type="PackedScene" id=150]
 [ext_resource path="res://Ego/U9/Lamp_Turn_FL.glb" type="PackedScene" id=151]
 [ext_resource path="res://Ego/U9/Lamp_Turn_FR.glb" type="PackedScene" id=152]
@@ -700,12 +690,17 @@ shader = SubResource( 200 )
 [ext_resource path="res://Ego/U9/Lamp_Reverse.glb" type="PackedScene" id=160]
 [ext_resource path="res://Ego/U9/Lamp_Fog_R.glb" type="PackedScene" id=161]
 
+[sub_resource type="Shader" id=200]
+code = "shader_type canvas_item;\nvoid fragment(){ vec2 px=SCREEN_PIXEL_SIZE; vec4 cc=texture(SCREEN_TEXTURE,SCREEN_UV); vec3 n=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(0,-px.y)).rgb; vec3 s=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(0,px.y)).rgb; vec3 w=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(-px.x,0)).rgb; vec3 e=texture(SCREEN_TEXTURE,SCREEN_UV+vec2(px.x,0)).rgb; vec3 avg=(n+s+w+e)*0.25; float lc=dot(cc.rgb,vec3(0.299,0.587,0.114)); float la=dot(avg,vec3(0.299,0.587,0.114)); float blend=clamp(abs(lc-la)*4.0,0.0,0.8); COLOR=vec4(mix(cc.rgb,avg,blend*0.85),cc.a); }"
+
+[sub_resource type="ShaderMaterial" id=201]
+shader = SubResource( 200 )
+
 [node name="ROOT" type="Spatial"]
 transform = Transform( -1.62921e-07, 0, 1, 0, 1, 0, -1, 0, -1.62921e-07, 0, 0, 0 )
 script = ExtResource( 57 )
 has_perf_brakes = true
 has_us_plate = true
-wheel_model_path_override = "res://Ego/U9/U9_Empty.tscn"
 wheel_type = 5
 max_skin_alpha = 0.454
 body_path = NodePath("Body/Body")
@@ -748,14 +743,14 @@ interior_rhd_path = NodePath("Interior_RHD")
 interior_lhd_path = NodePath("Interior")
 local_dir = "Ego/Y"
 terrain_dir = "Ego/v2023/Poppyseed/Terrain"
-brakes_standard_front_left = ExtResource( 142 )
-brakes_standard_rear_left = ExtResource( 142 )
-brakes_standard_front_right = ExtResource( 142 )
-brakes_standard_rear_right = ExtResource( 142 )
-brakes_perf_front_left = ExtResource( 142 )
-brakes_perf_rear_left = ExtResource( 142 )
-brakes_perf_front_right = ExtResource( 142 )
-brakes_perf_rear_right = ExtResource( 142 )
+brakes_standard_front_left = ExtResource( 22 )
+brakes_standard_rear_left = ExtResource( 65 )
+brakes_standard_front_right = ExtResource( 22 )
+brakes_standard_rear_right = ExtResource( 65 )
+brakes_perf_front_left = ExtResource( 30 )
+brakes_perf_rear_left = ExtResource( 23 )
+brakes_perf_front_right = ExtResource( 30 )
+brakes_perf_rear_right = ExtResource( 23 )
 defrost_front_path = NodePath("Spatials/Defrost_Front")
 defrost_rear_path = NodePath("Trunk_Spatial/Defrost_Rear")
 marker_locators_paths = [ NodePath("Hood_Spatial/Frunk_Marker"), NodePath("Trunk_Spatial/Trunk_Marker"), NodePath("Chargeport_Marker"), NodePath("Lock_Marker"), NodePath("Trunk_Spatial/Plate_Marker") ]
@@ -798,18 +793,21 @@ charge_cap_right_original_path = NodePath("Charge_Cap_Right")
 charge_cap_right_global_path = NodePath("Charge_Cap_Right_GLOBAL")
 brake_lights_trunk_global_path = NodePath("Trunk_Spatial/Brake_Lights_Center_GLOBAL")
 
-[node name="Body" type="Spatial" parent="."]
+[node name="Body" parent="." instance=ExtResource( 4 )]
 visible = false
 
-[node name="Body" type="MeshInstance" parent="Body"]
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+[node name="Body" parent="Body" index="0"]
+material/0 = ExtResource( 40 )
+material/1 = ExtResource( 38 )
+material/2 = ExtResource( 62 )
+material/3 = ExtResource( 66 )
+material/4 = ExtResource( 41 )
 
 [node name="DRL" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 27 )
+material/0 = ExtResource( 53 )
 
 [node name="Floor" type="MeshInstance" parent="."]
 mesh = ExtResource( 28 )
@@ -818,25 +816,27 @@ material/0 = ExtResource( 55 )
 [node name="Fog_Lights_Front" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 29 )
+material/0 = ExtResource( 53 )
 
 [node name="Headlights" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 16 )
+material/0 = ExtResource( 53 )
 
 [node name="Headlights_Projections" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 17 )
+material/0 = ExtResource( 50 )
 
 [node name="Interior" type="MeshInstance" parent="."]
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 9 )
+material/0 = ExtResource( 46 )
+material/1 = ExtResource( 52 )
+material/2 = ExtResource( 63 )
 
 [node name="SteeringWheelMarker" type="Spatial" parent="Interior"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.482055, 0.931283, -0.371298 )
@@ -846,8 +846,10 @@ marker_name = "steeringWheel"
 [node name="Interior_RHD" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 31 )
+material/0 = ExtResource( 46 )
+material/1 = ExtResource( 69 )
+material/2 = ExtResource( 63 )
 
 [node name="SteeringWheelMarker" type="Spatial" parent="Interior_RHD"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.482, 0.931, 0.371 )
@@ -857,105 +859,112 @@ marker_name = "steeringWheel"
 [node name="Left_Turn_Signal" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 8 )
+material/0 = ExtResource( 53 )
 
 [node name="Right_Turn_Signal" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 37 )
+material/0 = ExtResource( 53 )
 
 [node name="Lights" type="MeshInstance" parent="."]
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 10 )
+material/0 = ExtResource( 12 )
 
 [node name="Lights_Glass" type="MeshInstance" parent="."]
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 11 )
+material/0 = ExtResource( 43 )
 
 [node name="Taillights_Projection" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 33 )
+material/0 = ExtResource( 51 )
 
 [node name="Windows_Top" type="MeshInstance" parent="."]
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 24 )
+material/0 = ExtResource( 98 )
+material/1 = ExtResource( 42 )
+material/2 = ExtResource( 44 )
+material/3 = ExtResource( 95 )
+material/4 = ExtResource( 97 )
+material/5 = ExtResource( 96 )
 
 [node name="Brake_Lights_Left" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 2 )
+material/0 = ExtResource( 53 )
+material/1 = ExtResource( 12 )
 
 [node name="Brake_Lights_Right" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 3 )
+material/0 = ExtResource( 53 )
+material/1 = ExtResource( 12 )
 
 [node name="Brake_Lights_GLOBAL" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 59 )
+material/0 = ExtResource( 90 )
 
 [node name="Left_Turn_Signal_GLOBAL" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 58 )
+material/0 = ExtResource( 90 )
 
 [node name="Right_Turn_Signal_GLOBAL" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 48 )
+material/0 = ExtResource( 90 )
 
 [node name="Charge_Cap_Right" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 89 )
+material/0 = ExtResource( 12 )
 
 [node name="Charge_Cap_Right_GLOBAL" type="MeshInstance" parent="."]
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 74 )
+material/0 = ExtResource( 91 )
 
 [node name="DRL_GLOBAL" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 67 )
+material/0 = ExtResource( 90 )
 
 [node name="Fog_Lights_Front_GLOBAL" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 79 )
+material/0 = ExtResource( 90 )
 
 [node name="Headlights_GLOBAL" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 82 )
+material/0 = ExtResource( 90 )
 
 [node name="Lights_GLOBAL" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 85 )
+material/0 = ExtResource( 91 )
 
 [node name="Chargeport1" type="MeshInstance" parent="."]
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 93 )
 script = ExtResource( 100 )
 mode = 0
 color = Color( 1, 1, 1, 1 )
@@ -969,20 +978,22 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.934, 0.61, 0.88 )
 visible = false
 transform = Transform( 1, 0, 0, 0, 0.99918, 0.0404806, 0, -0.0404806, 0.99918, -0.16, 0.454, 0.039 )
 
-[node name="Door_RF_Mirror" type="Spatial" parent="Door_RF_Spatial/Door_RF_Mirror_Spatial"]
+[node name="Door_RF_Mirror" parent="Door_RF_Spatial/Door_RF_Mirror_Spatial" instance=ExtResource( 61 )]
 transform = Transform( 1, 0, 0, 0, 0.99918, -0.0404806, 0, 0.0404806, 0.99918, -0.774, -1.026, -0.961 )
 
-[node name="Door_RF_Mirror" type="MeshInstance" parent="Door_RF_Spatial/Door_RF_Mirror_Spatial/Door_RF_Mirror"]
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+[node name="Door_RF_Mirror" parent="Door_RF_Spatial/Door_RF_Mirror_Spatial/Door_RF_Mirror" index="0"]
+material/0 = ExtResource( 40 )
+material/1 = ExtResource( 38 )
 
-[node name="Door_RF" type="Spatial" parent="Door_RF_Spatial"]
+[node name="Door_RF" parent="Door_RF_Spatial" instance=ExtResource( 26 )]
 visible = false
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.934, -0.61, -0.88 )
 
-[node name="Door_RF" type="MeshInstance" parent="Door_RF_Spatial/Door_RF"]
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+[node name="Door_RF" parent="Door_RF_Spatial/Door_RF" index="0"]
+material/0 = ExtResource( 46 )
+material/1 = ExtResource( 41 )
+material/2 = ExtResource( 38 )
+material/3 = ExtResource( 40 )
 
 [node name="Window_RF_Spatial" type="Spatial" parent="Door_RF_Spatial"]
 transform = Transform( 1, 0, -2.84216e-14, 0, 1, 0, 2.84216e-14, 0, 1, -0.686, 0.473, -0.07 )
@@ -990,19 +1001,22 @@ transform = Transform( 1, 0, -2.84216e-14, 0, 1, 0, 2.84216e-14, 0, 1, -0.686, 0
 [node name="Window_RF" type="MeshInstance" parent="Door_RF_Spatial/Window_RF_Spatial"]
 visible = false
 transform = Transform( 1, 0, 2.84217e-14, 0, 1, 0, -2.84217e-14, 0, 1, -0.248, -1.083, -0.81 )
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 20 )
+material/0 = ExtResource( 6 )
+material/1 = ExtResource( 47 )
 
 [node name="Door_LR_Spatial" type="Spatial" parent="."]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22, 0.732, -0.886 )
 
-[node name="Door_LR" type="Spatial" parent="Door_LR_Spatial"]
+[node name="Door_LR" parent="Door_LR_Spatial" instance=ExtResource( 101 )]
 visible = false
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22, -0.732, 0.886 )
 
-[node name="Door_LR" type="MeshInstance" parent="Door_LR_Spatial/Door_LR"]
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+[node name="Door_LR" parent="Door_LR_Spatial/Door_LR" index="0"]
+material/0 = ExtResource( 46 )
+material/1 = ExtResource( 38 )
+material/2 = ExtResource( 41 )
+material/3 = ExtResource( 40 )
 
 [node name="Window_LR_Spatial" type="Spatial" parent="Door_LR_Spatial"]
 transform = Transform( 0.999998, 0, 0, 0, 1, 0, 0, 0, 0.999998, -0.45, 0.413, 0.106 )
@@ -1010,30 +1024,33 @@ transform = Transform( 0.999998, 0, 0, 0, 1, 0, 0, 0, 0.999998, -0.45, 0.413, 0.
 [node name="Window_LR" type="MeshInstance" parent="Door_LR_Spatial/Window_LR_Spatial"]
 visible = false
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.667664, -1.14119, 0.781677 )
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 19 )
+material/0 = ExtResource( 42 )
+material/1 = ExtResource( 44 )
 
 [node name="Door_LF_Spatial" type="Spatial" parent="."]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.934, 0.61, -0.88 )
 
-[node name="Door_LF" type="Spatial" parent="Door_LF_Spatial"]
+[node name="Door_LF" parent="Door_LF_Spatial" instance=ExtResource( 102 )]
 visible = false
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.934, -0.61, 0.88 )
 
-[node name="Door_LF" type="MeshInstance" parent="Door_LF_Spatial/Door_LF"]
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+[node name="Door_LF" parent="Door_LF_Spatial/Door_LF" index="0"]
+material/0 = ExtResource( 46 )
+material/1 = ExtResource( 41 )
+material/2 = ExtResource( 38 )
+material/3 = ExtResource( 40 )
 
 [node name="Door_LF_Mirror_Spatial" type="Spatial" parent="Door_LF_Spatial"]
 visible = false
 transform = Transform( 1, -1.5829e-08, -8.68863e-11, 1.58106e-08, 0.999071, -0.0430963, 7.68978e-10, 0.0430963, 0.999071, -0.16, 0.454, -0.0390002 )
 
-[node name="Door_LF_Mirror" type="Spatial" parent="Door_LF_Spatial/Door_LF_Mirror_Spatial"]
+[node name="Door_LF_Mirror" parent="Door_LF_Spatial/Door_LF_Mirror_Spatial" instance=ExtResource( 103 )]
 transform = Transform( 1, 0, 0, 0, 0.999071, 0.0430963, 0, -0.0430963, 0.999071, -0.774, -1.023, 0.964 )
 
-[node name="Door_LF_Mirror" type="MeshInstance" parent="Door_LF_Spatial/Door_LF_Mirror_Spatial/Door_LF_Mirror"]
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+[node name="Door_LF_Mirror" parent="Door_LF_Spatial/Door_LF_Mirror_Spatial/Door_LF_Mirror" index="0"]
+material/0 = ExtResource( 40 )
+material/1 = ExtResource( 38 )
 
 [node name="Window_LF_Spatial" type="Spatial" parent="Door_LF_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.686, 0.473, 0.07 )
@@ -1041,19 +1058,20 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.686, 0.473, 0.07 )
 [node name="Window_LF" type="MeshInstance" parent="Door_LF_Spatial/Window_LF_Spatial"]
 visible = false
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.248, -1.083, 0.81 )
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 15 )
+material/0 = ExtResource( 6 )
+material/1 = ExtResource( 47 )
 
 [node name="Hood_Spatial" type="Spatial" parent="."]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.08, 1, -1.42109e-14 )
 
-[node name="Hood" type="Spatial" parent="Hood_Spatial"]
+[node name="Hood" parent="Hood_Spatial" instance=ExtResource( 34 )]
 visible = false
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.08, -1, 0 )
 
-[node name="Hood" type="MeshInstance" parent="Hood_Spatial/Hood"]
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+[node name="Hood" parent="Hood_Spatial/Hood" index="0"]
+material/0 = ExtResource( 38 )
+material/1 = ExtResource( 40 )
 
 [node name="Frunk_Marker" type="Spatial" parent="Hood_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.05451, -0.0917859, 1.71802e-07 )
@@ -1070,13 +1088,15 @@ shape = SubResource( 2 )
 [node name="Door_RR_Spatial" type="Spatial" parent="."]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.223, 0.732, 0.886 )
 
-[node name="Door_RR" type="Spatial" parent="Door_RR_Spatial"]
+[node name="Door_RR" parent="Door_RR_Spatial" instance=ExtResource( 13 )]
 visible = false
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.223, -0.732, -0.886 )
 
-[node name="Door_RR" type="MeshInstance" parent="Door_RR_Spatial/Door_RR"]
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+[node name="Door_RR" parent="Door_RR_Spatial/Door_RR" index="0"]
+material/0 = ExtResource( 46 )
+material/1 = ExtResource( 38 )
+material/2 = ExtResource( 41 )
+material/3 = ExtResource( 40 )
 
 [node name="Window_RR_Spatial" type="Spatial" parent="Door_RR_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0.413, -0.106 )
@@ -1084,8 +1104,9 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0.413, -0.106 )
 [node name="Window_RR" type="MeshInstance" parent="Door_RR_Spatial/Window_RR_Spatial"]
 visible = false
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.672787, -1.14659, -0.779585 )
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 21 )
+material/0 = ExtResource( 42 )
+material/1 = ExtResource( 44 )
 
 [node name="Trunk_Spatial" type="Spatial" parent="."]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.29, 1.48, 0 )
@@ -1093,107 +1114,118 @@ transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.29, 1.48, 0 )
 [node name="Fog_Lights_Rear_Left" type="MeshInstance" parent="Trunk_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 90 )
+material/1 = ExtResource( 91 )
 
 [node name="Fog_Lights_Rear_Right" type="MeshInstance" parent="Trunk_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 36 )
+material/0 = ExtResource( 90 )
+material/1 = ExtResource( 91 )
 
 [node name="Reverse_Lights_Left" type="MeshInstance" parent="Trunk_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 113 )
+material/0 = ExtResource( 90 )
 
 [node name="Reverse_Lights_Right" type="MeshInstance" parent="Trunk_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 49 )
+material/0 = ExtResource( 90 )
 
 [node name="Headlights_Trunk_GLOBAL" type="MeshInstance" parent="Trunk_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 77 )
+material/0 = ExtResource( 90 )
 
 [node name="Brake_Lights_Center_GLOBAL" type="MeshInstance" parent="Trunk_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 86 )
+material/0 = ExtResource( 90 )
 
 [node name="Lights_Glass_Trunk" type="MeshInstance" parent="Trunk_Spatial"]
 visible = false
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 83 )
+material/0 = ExtResource( 43 )
 
 [node name="Lights_Trunk" type="MeshInstance" parent="Trunk_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 78 )
+material/0 = ExtResource( 12 )
+material/1 = ExtResource( 94 )
 
 [node name="Lights_Trunk_GLOBAL" type="MeshInstance" parent="Trunk_Spatial"]
 visible = false
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 81 )
+material/0 = ExtResource( 91 )
+material/1 = ExtResource( 92 )
 
 [node name="Windows_Rear" type="MeshInstance" parent="Trunk_Spatial"]
 visible = false
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 80 )
+material/0 = ExtResource( 98 )
+material/1 = ExtResource( 95 )
 
 [node name="Defrost_Rear" type="MeshInstance" parent="Trunk_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 76 )
+material/0 = ExtResource( 72 )
 script = ExtResource( 73 )
 
-[node name="Trunk" type="Spatial" parent="Trunk_Spatial"]
+[node name="Trunk" parent="Trunk_Spatial" instance=ExtResource( 18 )]
 visible = false
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
 
-[node name="Trunk" type="MeshInstance" parent="Trunk_Spatial/Trunk"]
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+[node name="Trunk" parent="Trunk_Spatial/Trunk" index="0"]
+material/0 = ExtResource( 12 )
+material/1 = ExtResource( 40 )
+material/2 = ExtResource( 38 )
+material/3 = ExtResource( 62 )
+material/4 = ExtResource( 41 )
+material/5 = ExtResource( 66 )
+material/6 = ExtResource( 46 )
+material/7 = ExtResource( 63 )
 
 [node name="Spoiler1" type="MeshInstance" parent="Trunk_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 32 )
+material/0 = ExtResource( 54 )
 
 [node name="Plate_EU" type="MeshInstance" parent="Trunk_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 7 )
+material/0 = ExtResource( 45 )
 
 [node name="Plate_US" type="MeshInstance" parent="Trunk_Spatial"]
 visible = false
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29035, -1.47826, 0.000294685 )
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 35 )
+material/0 = ExtResource( 45 )
 
 [node name="Headlights_Trunk" type="MeshInstance" parent="Trunk_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 56 )
+material/0 = ExtResource( 53 )
 
 [node name="Brake_Lights_Center" type="MeshInstance" parent="Trunk_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.29, -1.48, 0 )
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 1 )
+material/0 = ExtResource( 53 )
 
 [node name="Trunk_Marker" type="Spatial" parent="Trunk_Spatial"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.891737, -0.135602, -1.45283e-07 )
@@ -1226,14 +1258,14 @@ transform = Transform( 0.96074, 0, 0.277449, 0, 1, 0, -0.277449, 0, 0.96074, -1.
 
 [node name="Charge_Cap_GLOBAL" type="MeshInstance" parent="Charge_Cap_Spatial"]
 transform = Transform( 0.960741, 0, -0.277449, 0, 1, 0, 0.277449, 0, 0.960741, 1.5971, -1.098, 1.25644 )
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 88 )
+material/0 = ExtResource( 91 )
 
 [node name="Charge_Cap" type="MeshInstance" parent="Charge_Cap_Spatial"]
 transform = Transform( 0.960741, 1.33227e-15, -0.277449, -4.47035e-08, 1, -7.45058e-09, 0.277449, -1.49012e-08, 0.960741, 1.5971, -1.098, 1.25644 )
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 5 )
+material/0 = ExtResource( 12 )
 
 [node name="HoodAnimation" type="AnimationPlayer" parent="."]
 anims/Hood = SubResource( 7 )
@@ -1316,6 +1348,7 @@ visible = false
 visible = false
 transform = Transform( -8.8694e-08, 0.754363, 0.173648, 0, -0.133015, 0.984808, 0.5444, 1.22901e-07, 2.82909e-08, 0.324863, 1.12186, -0.362554 )
 visible = false
+mesh = SubResource( 30 )
 material = ExtResource( 60 )
 script = ExtResource( 64 )
 
@@ -1323,6 +1356,7 @@ script = ExtResource( 64 )
 visible = false
 transform = Transform( -8.87079e-08, 0.754786, 0.173648, 0, -0.133089, 0.984808, 0.544485, 1.2297e-07, 2.82909e-08, 0.324863, 1.12186, 0.385455 )
 visible = false
+mesh = SubResource( 30 )
 material = ExtResource( 60 )
 script = ExtResource( 64 )
 
@@ -1357,8 +1391,8 @@ transform = Transform( -1, 0, 0, 0, 1, 0, 0, 0, 1, -1.37, 0.345, 0.778 )
 [node name="Defrost_Front" type="MeshInstance" parent="Spatials"]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 75 )
+material/0 = ExtResource( 70 )
 script = ExtResource( 71 )
 
 [node name="ChargePort" type="Spatial" parent="Spatials"]
@@ -1424,67 +1458,69 @@ shape = SubResource( 31 )
 [node name="Lock_Marker" type="Spatial" parent="."]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.72571, 0 )
 
-[node name="Plate_Viewport" type="Spatial" parent="."]
+[node name="Plate_Viewport" parent="." instance=ExtResource( 99 )]
 visible = false
 
 [node name="Headlights_Rear" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 104 )
+material/0 = ExtResource( 53 )
 
 [node name="Headlights_Rear_GLOBAL" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 105 )
+material/0 = ExtResource( 90 )
 
 [node name="Left_Turn_Signal_Rear_GLOBAL" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 25 )
+material/0 = ExtResource( 90 )
 
 [node name="Lights_Rear" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 39 )
+material/0 = ExtResource( 12 )
 
 [node name="Lights_Rear_GLOBAL" type="MeshInstance" parent="."]
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 14 )
+material/0 = ExtResource( 91 )
 
 [node name="Right_Turn_Signal_Rear_GLOBAL" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 106 )
+material/0 = ExtResource( 90 )
 
 [node name="Brake_Lights_Left_ECE" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 108 )
+material/0 = ExtResource( 111 )
+material/1 = ExtResource( 114 )
 
 [node name="Brake_Lights_Right_ECE" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 107 )
+material/0 = ExtResource( 111 )
+material/1 = ExtResource( 114 )
 
 [node name="Left_Turn_Signal_Rear_ECE" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 109 )
+material/0 = ExtResource( 112 )
 
 [node name="Right_Turn_Signal_Rear_ECE" type="MeshInstance" parent="."]
 visible = false
 visible = false
-mesh = ExtResource( 140 )
-material/0 = ExtResource( 141 )
+mesh = ExtResource( 110 )
+material/0 = ExtResource( 112 )
 
 [editable path="Body"]
 

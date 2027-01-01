@@ -4,10 +4,10 @@
   {
    "id": "u9red",
    "name": "仰望 U9 红色",
-   "version": "1.1",
+   "version": "1.2",
    "author": "gan",
    "description": "红色仰望 U9（Model Y 适配）。开门/开盖/车窗同步，刹车灯/转向/日行/倒车/雾灯信号同步，车轮转向滚动联动。",
-   "changes": "补预览图与needs清单，修复管理器暂无预览。",
+   "changes": "退回实车可用的 v9 场景结构（去掉空网格隐藏，修复 apviz 崩溃被自动换回原厂），保留灯光信号；预览图改为真 JPEG 960x600。",
    "requires": {
     "cars": [
      "MODEL_Y"
@@ -18,6 +18,12 @@
    },
    "root": "models/u9red/resources",
    "pictures": "models/u9red/preview",
+   "shot_titles": {
+    "shot_front": "前45",
+    "shot_rear": "后45",
+    "shot_side": "侧面",
+    "shot_open": "开门开盖"
+   },
    "files": [
     {
      "path": ".import/Body.glb-550f804e46c2e9a5b359c1d60067d161.md5",
@@ -605,21 +611,6 @@
      "sha256": "b9771c98c2e41d3c785809803b65960a1d653f4e85c6f09a7aa38253d6801b6d"
     },
     {
-     "path": "Ego/U9/U9_Empty.mesh",
-     "size": 685,
-     "sha256": "b7ecaa2e5adef7cdea4b99a55b52f934cbfb9eddb216f7313bcfbf7968b711a1"
-    },
-    {
-     "path": "Ego/U9/U9_Empty.tscn",
-     "size": 58,
-     "sha256": "d20499223e77446cd3b75d88602bbfd0ce106c9376bd1f22b1539e42519394e1"
-    },
-    {
-     "path": "Ego/U9/U9_Hidden.material",
-     "size": 702,
-     "sha256": "17535a5fec6c99c4940aeca0aedfb1a01ae01af6f9f1dcdb2d3219773209b504"
-    },
-    {
      "path": "Ego/U9/Wheel_LF.glb",
      "size": 474964,
      "sha256": "954df32acee2c4ffe0fce60314c07faf879657b023b1d4bd8974b42eebea4c74"
@@ -701,8 +692,8 @@
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
-     "size": 63870,
-     "sha256": "50c12d60760119d0173cb9b55501d5e50e1b7dcd6f0c2f0121f6517c92aa7f84"
+     "size": 64797,
+     "sha256": "4e36d4a8085497f0e0671498a52716dd49b8a4862eab3c6b399ae820a7dd2c8b"
     }
    ],
    "needs": [
@@ -735,6 +726,73 @@
     "Ego/Y/Light_Fade_Global.material",
     "Ego/Y/Light_Global.material",
     "Ego/Y/Lights.material",
+    "Ego/Y/Objects/Body.glb",
+    "Ego/Y/Objects/Brake_Lights_Center.obj",
+    "Ego/Y/Objects/Brake_Lights_Center_GLOBAL.obj",
+    "Ego/Y/Objects/Brake_Lights_GLOBAL.obj",
+    "Ego/Y/Objects/Brake_Lights_Left.obj",
+    "Ego/Y/Objects/Brake_Lights_Left_ECE.obj",
+    "Ego/Y/Objects/Brake_Lights_Right.obj",
+    "Ego/Y/Objects/Brake_Lights_Right_ECE.obj",
+    "Ego/Y/Objects/Charge_Cap.obj",
+    "Ego/Y/Objects/Charge_Cap_GLOBAL.obj",
+    "Ego/Y/Objects/Charge_Cap_Right.obj",
+    "Ego/Y/Objects/Charge_Cap_Right_GLOBAL.obj",
+    "Ego/Y/Objects/Chargeport1.obj",
+    "Ego/Y/Objects/DRL.obj",
+    "Ego/Y/Objects/DRL_GLOBAL.obj",
+    "Ego/Y/Objects/Defrost_Front.obj",
+    "Ego/Y/Objects/Defrost_Rear.obj",
+    "Ego/Y/Objects/Door_LF.glb",
+    "Ego/Y/Objects/Door_LF_Mirror.glb",
+    "Ego/Y/Objects/Door_LR.glb",
+    "Ego/Y/Objects/Door_RF.glb",
+    "Ego/Y/Objects/Door_RF_Mirror.glb",
+    "Ego/Y/Objects/Door_RR.glb",
+    "Ego/Y/Objects/Floor.obj",
+    "Ego/Y/Objects/Fog_Lights_Front.obj",
+    "Ego/Y/Objects/Fog_Lights_Front_GLOBAL.obj",
+    "Ego/Y/Objects/Fog_Lights_Rear_Left.obj",
+    "Ego/Y/Objects/Fog_Lights_Rear_Right.obj",
+    "Ego/Y/Objects/Headlights.obj",
+    "Ego/Y/Objects/Headlights_GLOBAL.obj",
+    "Ego/Y/Objects/Headlights_Projection.obj",
+    "Ego/Y/Objects/Headlights_Rear.obj",
+    "Ego/Y/Objects/Headlights_Rear_GLOBAL.obj",
+    "Ego/Y/Objects/Headlights_Trunk.obj",
+    "Ego/Y/Objects/Headlights_Trunk_GLOBAL.obj",
+    "Ego/Y/Objects/Hood.glb",
+    "Ego/Y/Objects/Interior1.obj",
+    "Ego/Y/Objects/Interior_RHD.obj",
+    "Ego/Y/Objects/Left_Turn_Signal.obj",
+    "Ego/Y/Objects/Left_Turn_Signal_GLOBAL.obj",
+    "Ego/Y/Objects/Left_Turn_Signal_Rear_ECE.obj",
+    "Ego/Y/Objects/Left_Turn_Signal_Rear_GLOBAL.obj",
+    "Ego/Y/Objects/Lights.obj",
+    "Ego/Y/Objects/Lights_GLOBAL.obj",
+    "Ego/Y/Objects/Lights_Glass.obj",
+    "Ego/Y/Objects/Lights_Glass_Trunk.obj",
+    "Ego/Y/Objects/Lights_Rear.obj",
+    "Ego/Y/Objects/Lights_Rear_GLOBAL.obj",
+    "Ego/Y/Objects/Lights_Trunk.obj",
+    "Ego/Y/Objects/Lights_Trunk_GLOBAL.obj",
+    "Ego/Y/Objects/Plate_EU.obj",
+    "Ego/Y/Objects/Plate_US.obj",
+    "Ego/Y/Objects/Reverse_Lights_Left.obj",
+    "Ego/Y/Objects/Reverse_Lights_Right.obj",
+    "Ego/Y/Objects/Right_Turn_Signal.obj",
+    "Ego/Y/Objects/Right_Turn_Signal_GLOBAL.obj",
+    "Ego/Y/Objects/Right_Turn_Signal_Rear_ECE.obj",
+    "Ego/Y/Objects/Right_Turn_Signal_Rear_GLOBAL.obj",
+    "Ego/Y/Objects/Spoiler1.obj",
+    "Ego/Y/Objects/Taillights_Projection.obj",
+    "Ego/Y/Objects/Trunk.glb",
+    "Ego/Y/Objects/Window_LF.obj",
+    "Ego/Y/Objects/Window_LR.obj",
+    "Ego/Y/Objects/Window_RF.obj",
+    "Ego/Y/Objects/Window_RR.obj",
+    "Ego/Y/Objects/Windows_Rear.obj",
+    "Ego/Y/Objects/Windows_Top.obj",
     "Ego/Y/PaintSkybox.material",
     "Ego/Y/Paint_Fade.material",
     "Ego/Y/Paint_Rough.material",
@@ -746,67 +804,73 @@
     "misc_geom/Plate_Viewport.tscn",
     "mobile/materials/airflow.material",
     "mobile/materials/defrost_front.material",
-    "mobile/materials/defrost_rear.material"
+    "mobile/materials/defrost_rear.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_Y.gd",
+    "scripts/ChargePortLED.gd"
    ],
    "preview": {
     "spin": [
      {
-      "path": "models/u9red/preview/shot_front.jpg",
-      "size": 121106,
-      "sha256": "b0253ee85b74dddec83b55060033a0b36c57deab4ccb4ed10077e7239d4c82e8"
+      "path": "models/u9red/preview/spin_00.jpg",
+      "size": 64948,
+      "sha256": "5782d23319e1b48b23335a83ea6489b7f7566a1f17f2a0e96947fec4049ec8c1"
      },
      {
-      "path": "models/u9red/preview/shot_side.jpg",
-      "size": 106523,
-      "sha256": "a9b005f800f80fe8e061a002585e5a0f9acddc72f0c12de1baa2ef21193d41df"
+      "path": "models/u9red/preview/spin_01.jpg",
+      "size": 55120,
+      "sha256": "58028af61ff36b548a38f065608a8ef921b4efb596fbf9848aaff52239c9318b"
      },
      {
-      "path": "models/u9red/preview/shot_rear.jpg",
-      "size": 129037,
-      "sha256": "7edfcecbf0d129964be069837b532822a3268b6cf6950ed7396c809501d05122"
+      "path": "models/u9red/preview/spin_02.jpg",
+      "size": 57965,
+      "sha256": "cfdd3c4dc97a7091180e996fb1c424e905beed00f447f61ca70b93ad389cbd47"
      },
      {
-      "path": "models/u9red/preview/shot_side.jpg",
-      "size": 106523,
-      "sha256": "a9b005f800f80fe8e061a002585e5a0f9acddc72f0c12de1baa2ef21193d41df"
+      "path": "models/u9red/preview/spin_03.jpg",
+      "size": 55120,
+      "sha256": "58028af61ff36b548a38f065608a8ef921b4efb596fbf9848aaff52239c9318b"
      }
     ],
     "shots": [
      {
       "title": "前45",
       "path": "models/u9red/preview/shot_front.jpg",
-      "size": 121106,
-      "sha256": "b0253ee85b74dddec83b55060033a0b36c57deab4ccb4ed10077e7239d4c82e8"
+      "size": 65695,
+      "sha256": "fcd183693da08cbc29174ef202114877e4d4e2f6da8992ab4fe55a49062aaad8"
      },
      {
       "title": "后45",
       "path": "models/u9red/preview/shot_rear.jpg",
-      "size": 129037,
-      "sha256": "7edfcecbf0d129964be069837b532822a3268b6cf6950ed7396c809501d05122"
+      "size": 58433,
+      "sha256": "b937a05863cf15133e63c89c9bc44503fdfa383b0c5de44e3e7f0ccc67a548d1"
      },
      {
       "title": "侧面",
       "path": "models/u9red/preview/shot_side.jpg",
-      "size": 106523,
-      "sha256": "a9b005f800f80fe8e061a002585e5a0f9acddc72f0c12de1baa2ef21193d41df"
+      "size": 55692,
+      "sha256": "3a405b0cd19abc9ea133782bb529ab722b3126bb3c99617545c205ad3a2e9959"
      },
      {
       "title": "开门开盖",
       "path": "models/u9red/preview/shot_open.jpg",
-      "size": 160892,
-      "sha256": "f91e9b51d148b33fd72f7c20aa9b0e49b049410a2816edee3940d0c72cb3564e"
+      "size": 73548,
+      "sha256": "9f57b12668a7fe6815bafb91c6d02eb76f15815342204de17fbb280edaec1152"
      }
     ]
    },
-   "download_size": 16909738
+   "download_size": 10060705
   },
   {
    "id": "u9redblack",
    "name": "仰望 U9 红黑",
-   "version": "1.2",
+   "version": "1.3",
    "author": "gan",
    "description": "红色仰望 U9 黑顶配色（Model Y 适配）：深金属红车身、黑色车顶/后甲板/尾翼、黑轮毂银边。开门/开盖/车窗同步，刹车灯/转向/日行/倒车/雾灯信号同步，车轮转向滚动联动。",
-   "changes": "补预览图与needs清单，修复管理器暂无预览。",
+   "changes": "退回实车可用的 v9 场景结构（去掉空网格隐藏，修复 apviz 崩溃被自动换回原厂），保留灯光信号；预览图改为真 JPEG 960x600。",
    "requires": {
     "cars": [
      "MODEL_Y"
@@ -817,6 +881,12 @@
    },
    "root": "models/u9redblack/resources",
    "pictures": "models/u9redblack/preview",
+   "shot_titles": {
+    "shot_front": "前45",
+    "shot_rear": "后45",
+    "shot_side": "侧面",
+    "shot_open": "开门开盖"
+   },
    "files": [
     {
      "path": ".import/Body.glb-550f804e46c2e9a5b359c1d60067d161.md5",
@@ -1409,21 +1479,6 @@
      "sha256": "b9771c98c2e41d3c785809803b65960a1d653f4e85c6f09a7aa38253d6801b6d"
     },
     {
-     "path": "Ego/U9/U9_Empty.mesh",
-     "size": 685,
-     "sha256": "b7ecaa2e5adef7cdea4b99a55b52f934cbfb9eddb216f7313bcfbf7968b711a1"
-    },
-    {
-     "path": "Ego/U9/U9_Empty.tscn",
-     "size": 58,
-     "sha256": "d20499223e77446cd3b75d88602bbfd0ce106c9376bd1f22b1539e42519394e1"
-    },
-    {
-     "path": "Ego/U9/U9_Hidden.material",
-     "size": 702,
-     "sha256": "17535a5fec6c99c4940aeca0aedfb1a01ae01af6f9f1dcdb2d3219773209b504"
-    },
-    {
      "path": "Ego/U9/Wheel_LF.glb",
      "size": 474840,
      "sha256": "c218b5b75be2feb21f6677a143b6d76fd2dcbd9ad10903e2b311977761a7bcdd"
@@ -1505,8 +1560,8 @@
     },
     {
      "path": "Ego/Y/Model_Y_High.tscn",
-     "size": 63870,
-     "sha256": "50c12d60760119d0173cb9b55501d5e50e1b7dcd6f0c2f0121f6517c92aa7f84"
+     "size": 64797,
+     "sha256": "4e36d4a8085497f0e0671498a52716dd49b8a4862eab3c6b399ae820a7dd2c8b"
     }
    ],
    "needs": [
@@ -1539,6 +1594,73 @@
     "Ego/Y/Light_Fade_Global.material",
     "Ego/Y/Light_Global.material",
     "Ego/Y/Lights.material",
+    "Ego/Y/Objects/Body.glb",
+    "Ego/Y/Objects/Brake_Lights_Center.obj",
+    "Ego/Y/Objects/Brake_Lights_Center_GLOBAL.obj",
+    "Ego/Y/Objects/Brake_Lights_GLOBAL.obj",
+    "Ego/Y/Objects/Brake_Lights_Left.obj",
+    "Ego/Y/Objects/Brake_Lights_Left_ECE.obj",
+    "Ego/Y/Objects/Brake_Lights_Right.obj",
+    "Ego/Y/Objects/Brake_Lights_Right_ECE.obj",
+    "Ego/Y/Objects/Charge_Cap.obj",
+    "Ego/Y/Objects/Charge_Cap_GLOBAL.obj",
+    "Ego/Y/Objects/Charge_Cap_Right.obj",
+    "Ego/Y/Objects/Charge_Cap_Right_GLOBAL.obj",
+    "Ego/Y/Objects/Chargeport1.obj",
+    "Ego/Y/Objects/DRL.obj",
+    "Ego/Y/Objects/DRL_GLOBAL.obj",
+    "Ego/Y/Objects/Defrost_Front.obj",
+    "Ego/Y/Objects/Defrost_Rear.obj",
+    "Ego/Y/Objects/Door_LF.glb",
+    "Ego/Y/Objects/Door_LF_Mirror.glb",
+    "Ego/Y/Objects/Door_LR.glb",
+    "Ego/Y/Objects/Door_RF.glb",
+    "Ego/Y/Objects/Door_RF_Mirror.glb",
+    "Ego/Y/Objects/Door_RR.glb",
+    "Ego/Y/Objects/Floor.obj",
+    "Ego/Y/Objects/Fog_Lights_Front.obj",
+    "Ego/Y/Objects/Fog_Lights_Front_GLOBAL.obj",
+    "Ego/Y/Objects/Fog_Lights_Rear_Left.obj",
+    "Ego/Y/Objects/Fog_Lights_Rear_Right.obj",
+    "Ego/Y/Objects/Headlights.obj",
+    "Ego/Y/Objects/Headlights_GLOBAL.obj",
+    "Ego/Y/Objects/Headlights_Projection.obj",
+    "Ego/Y/Objects/Headlights_Rear.obj",
+    "Ego/Y/Objects/Headlights_Rear_GLOBAL.obj",
+    "Ego/Y/Objects/Headlights_Trunk.obj",
+    "Ego/Y/Objects/Headlights_Trunk_GLOBAL.obj",
+    "Ego/Y/Objects/Hood.glb",
+    "Ego/Y/Objects/Interior1.obj",
+    "Ego/Y/Objects/Interior_RHD.obj",
+    "Ego/Y/Objects/Left_Turn_Signal.obj",
+    "Ego/Y/Objects/Left_Turn_Signal_GLOBAL.obj",
+    "Ego/Y/Objects/Left_Turn_Signal_Rear_ECE.obj",
+    "Ego/Y/Objects/Left_Turn_Signal_Rear_GLOBAL.obj",
+    "Ego/Y/Objects/Lights.obj",
+    "Ego/Y/Objects/Lights_GLOBAL.obj",
+    "Ego/Y/Objects/Lights_Glass.obj",
+    "Ego/Y/Objects/Lights_Glass_Trunk.obj",
+    "Ego/Y/Objects/Lights_Rear.obj",
+    "Ego/Y/Objects/Lights_Rear_GLOBAL.obj",
+    "Ego/Y/Objects/Lights_Trunk.obj",
+    "Ego/Y/Objects/Lights_Trunk_GLOBAL.obj",
+    "Ego/Y/Objects/Plate_EU.obj",
+    "Ego/Y/Objects/Plate_US.obj",
+    "Ego/Y/Objects/Reverse_Lights_Left.obj",
+    "Ego/Y/Objects/Reverse_Lights_Right.obj",
+    "Ego/Y/Objects/Right_Turn_Signal.obj",
+    "Ego/Y/Objects/Right_Turn_Signal_GLOBAL.obj",
+    "Ego/Y/Objects/Right_Turn_Signal_Rear_ECE.obj",
+    "Ego/Y/Objects/Right_Turn_Signal_Rear_GLOBAL.obj",
+    "Ego/Y/Objects/Spoiler1.obj",
+    "Ego/Y/Objects/Taillights_Projection.obj",
+    "Ego/Y/Objects/Trunk.glb",
+    "Ego/Y/Objects/Window_LF.obj",
+    "Ego/Y/Objects/Window_LR.obj",
+    "Ego/Y/Objects/Window_RF.obj",
+    "Ego/Y/Objects/Window_RR.obj",
+    "Ego/Y/Objects/Windows_Rear.obj",
+    "Ego/Y/Objects/Windows_Top.obj",
     "Ego/Y/PaintSkybox.material",
     "Ego/Y/Paint_Fade.material",
     "Ego/Y/Paint_Rough.material",
@@ -1550,59 +1672,65 @@
     "misc_geom/Plate_Viewport.tscn",
     "mobile/materials/airflow.material",
     "mobile/materials/defrost_front.material",
-    "mobile/materials/defrost_rear.material"
+    "mobile/materials/defrost_rear.material",
+    "mobile/scripts/Airflow.gd",
+    "mobile/scripts/DefrostFront.gd",
+    "mobile/scripts/DefrostRear.gd",
+    "mobile/scripts/Marker.gd",
+    "mobile/scripts/Vehicles/Model_Y.gd",
+    "scripts/ChargePortLED.gd"
    ],
    "preview": {
     "spin": [
      {
-      "path": "models/u9redblack/preview/shot_front.jpg",
-      "size": 166526,
-      "sha256": "aae19ce81670a89b715f630824d13600bde382699549fad2642da6628fabfe6a"
+      "path": "models/u9redblack/preview/spin_00.jpg",
+      "size": 72591,
+      "sha256": "415533328921d751a3c40ed904dcc7abdf132e1426d92abdf751b50e0fe62fc6"
      },
      {
-      "path": "models/u9redblack/preview/shot_side.jpg",
-      "size": 166526,
-      "sha256": "aae19ce81670a89b715f630824d13600bde382699549fad2642da6628fabfe6a"
+      "path": "models/u9redblack/preview/spin_01.jpg",
+      "size": 65960,
+      "sha256": "ec263b513c562e715b3dcdb1fc2047dbca38b2c8b7ada6860ef6d0a16972d012"
      },
      {
-      "path": "models/u9redblack/preview/shot_rear.jpg",
-      "size": 141809,
-      "sha256": "c8331a5856f79da6c2004d9e116b4a6b1c167e37da6b47e3797770ae22118710"
+      "path": "models/u9redblack/preview/spin_02.jpg",
+      "size": 64797,
+      "sha256": "4e3c0b464f9d88eaaaa853e0bd8080dd196c7dfe93987a05a04053188ea7c263"
      },
      {
-      "path": "models/u9redblack/preview/shot_side.jpg",
-      "size": 166526,
-      "sha256": "aae19ce81670a89b715f630824d13600bde382699549fad2642da6628fabfe6a"
+      "path": "models/u9redblack/preview/spin_03.jpg",
+      "size": 65960,
+      "sha256": "ec263b513c562e715b3dcdb1fc2047dbca38b2c8b7ada6860ef6d0a16972d012"
      }
     ],
     "shots": [
      {
       "title": "前45",
       "path": "models/u9redblack/preview/shot_front.jpg",
-      "size": 166526,
-      "sha256": "aae19ce81670a89b715f630824d13600bde382699549fad2642da6628fabfe6a"
+      "size": 73054,
+      "sha256": "fed0a60bafef07453b691f30f33b61289f6fc4fb13f0f08b5696d943004afb5f"
      },
      {
       "title": "后45",
       "path": "models/u9redblack/preview/shot_rear.jpg",
-      "size": 141809,
-      "sha256": "c8331a5856f79da6c2004d9e116b4a6b1c167e37da6b47e3797770ae22118710"
+      "size": 64881,
+      "sha256": "e396f98aeb510b3d56d1c38a7ec5cde7f840331914af7415a69d689540d48c66"
      },
      {
       "title": "侧面",
       "path": "models/u9redblack/preview/shot_side.jpg",
-      "size": 166526,
-      "sha256": "aae19ce81670a89b715f630824d13600bde382699549fad2642da6628fabfe6a"
+      "size": 66123,
+      "sha256": "93deef553058757bdfa1f6522deb5ae62e36feb53255b07acfcd0b613756ca74"
      },
      {
       "title": "开门开盖",
       "path": "models/u9redblack/preview/shot_open.jpg",
-      "size": 158180,
-      "sha256": "b6bc1b4f2d67bf1f4f3b5d6dafac675fb2a925d06729c22e9af9a5ac936e75ce"
+      "size": 85031,
+      "sha256": "3da530868736b6778ca892538e08f0c5edcdad684706109eebf8252007f9058a"
      }
     ]
    },
-   "download_size": 19971459
+   "download_size": 11460745
   }
  ]
 }
