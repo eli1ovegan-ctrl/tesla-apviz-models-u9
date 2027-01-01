@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://Ego/U9/U9_Empty.mesh" type="ArrayMesh" id=1]
+[ext_resource path="res://Ego/U9/U9_Hidden.material" type="Material" id=2]
+[ext_resource path="res://Ego/U9/U9_Wheel.gd" type="Script" id=3]
+
+[node name="Spatial" type="Spatial"]
+script = ExtResource( 3 )
+
+[node name="Wheel" type="MeshInstance" parent="."]
+mesh = ExtResource( 1 )
+material/0 = ExtResource( 2 )
+
+[node name="HubFront" type="MeshInstance" parent="."]
+mesh = ExtResource( 1 )
+material/0 = ExtResource( 2 )
+
+[node name="HubRear" type="MeshInstance" parent="."]
+visible = false
+mesh = ExtResource( 1 )
+material/0 = ExtResource( 2 )
