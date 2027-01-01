@@ -1,0 +1,28 @@
+name: unpack-u9
+on:
+  push:
+    paths:
+      - ".github/workflows/unpack.yml"
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode binary files
+        run: |
+          for m in u9red u9redblack; do
+            base64 -d .unpack/U9_Empty.mesh.b64 > models/$m/resources/Ego/U9/U9_Empty.mesh
+            base64 -d .unpack/U9_Hidden.material.b64 > models/$m/resources/Ego/U9/U9_Hidden.material
+          done
+          echo "b7ecaa2e5adef7cdea4b99a55b52f934cbfb9eddb216f7313bcfbf7968b711a1  models/u9red/resources/Ego/U9/U9_Empty.mesh" | sha256sum -c -
+          echo "17535a5fec6c99c4940aeca0aedfb1a01ae01af6f9f1dcdb2d3219773209b504  models/u9red/resources/Ego/U9/U9_Hidden.material" | sha256sum -c -
+          rm -rf .unpack .github/workflows/unpack.yml
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "U9 v13 binaries (empty mesh/hidden material)"
+          git push
