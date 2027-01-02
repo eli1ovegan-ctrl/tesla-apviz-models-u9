@@ -4,8 +4,8 @@
 
 [resource]
 params_cull_mode = 2
-albedo_color = Color( 1.0000, 1.0000, 1.0000, 1.0000 )
+albedo_color = Color( 0.2500, 0.2700, 0.3000, 1.0000 )
 albedo_texture = ExtResource( 1 )
-metallic = 0.2200
+metallic = 0.0500
 metallic_specular = 0.3200
-roughness = 0.5200
+roughness = 0.6800

@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/aiCarPaint3.png-725192d2704ec1a85cbbb7e4a5a1c7a8.stex"
+path.s3tc="res://.import/aiCarPaint3.png-725192d2704ec1a85cbbb7e4a5a1c7a8.s3tc.stex"
+path.etc2="res://.import/aiCarPaint3.png-725192d2704ec1a85cbbb7e4a5a1c7a8.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://Ego/AE86/Textures/aiCarPaint3.png"
-dest_files=[ "res://.import/aiCarPaint3.png-725192d2704ec1a85cbbb7e4a5a1c7a8.stex" ]
+dest_files=[ "res://.import/aiCarPaint3.png-725192d2704ec1a85cbbb7e4a5a1c7a8.s3tc.stex", "res://.import/aiCarPaint3.png-725192d2704ec1a85cbbb7e4a5a1c7a8.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=1.0
 compress/hdr_mode=0
 compress/bptc_ldr=0

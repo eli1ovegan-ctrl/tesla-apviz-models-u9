@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/taillight.png-2bfce34a1bcc96164d8e253a918776ba.stex"
+path.s3tc="res://.import/taillight.png-2bfce34a1bcc96164d8e253a918776ba.s3tc.stex"
+path.etc2="res://.import/taillight.png-2bfce34a1bcc96164d8e253a918776ba.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://Ego/AE86/Textures/taillight.png"
-dest_files=[ "res://.import/taillight.png-2bfce34a1bcc96164d8e253a918776ba.stex" ]
+dest_files=[ "res://.import/taillight.png-2bfce34a1bcc96164d8e253a918776ba.s3tc.stex", "res://.import/taillight.png-2bfce34a1bcc96164d8e253a918776ba.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=1.0
 compress/hdr_mode=0
 compress/bptc_ldr=0

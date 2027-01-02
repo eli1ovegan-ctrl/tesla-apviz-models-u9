@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/Mat_Plane.png-3d2e3c441c1c30b492f8ec78983700f8.stex"
+path.s3tc="res://.import/Mat_Plane.png-3d2e3c441c1c30b492f8ec78983700f8.s3tc.stex"
+path.etc2="res://.import/Mat_Plane.png-3d2e3c441c1c30b492f8ec78983700f8.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://Ego/HarrierGR7/Textures/Mat_Plane.png"
-dest_files=[ "res://.import/Mat_Plane.png-3d2e3c441c1c30b492f8ec78983700f8.stex" ]
+dest_files=[ "res://.import/Mat_Plane.png-3d2e3c441c1c30b492f8ec78983700f8.s3tc.stex", "res://.import/Mat_Plane.png-3d2e3c441c1c30b492f8ec78983700f8.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=1.0
 compress/hdr_mode=0
 compress/bptc_ldr=0

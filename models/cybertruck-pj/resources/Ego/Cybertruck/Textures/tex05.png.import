@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/tex05.png-968e11d72798a62be665d6d066e115ff.stex"
+path.s3tc="res://.import/tex05.png-968e11d72798a62be665d6d066e115ff.s3tc.stex"
+path.etc2="res://.import/tex05.png-968e11d72798a62be665d6d066e115ff.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://Ego/Cybertruck/Textures/tex05.png"
-dest_files=[ "res://.import/tex05.png-968e11d72798a62be665d6d066e115ff.stex" ]
+dest_files=[ "res://.import/tex05.png-968e11d72798a62be665d6d066e115ff.s3tc.stex", "res://.import/tex05.png-968e11d72798a62be665d6d066e115ff.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=1.0
 compress/hdr_mode=0
 compress/bptc_ldr=0
@@ -28,7 +30,6 @@ process/fix_alpha_border=true
 process/premult_alpha=false
 process/HDR_as_SRGB=false
 process/invert_color=false
-process/normal_map_invert_y=false
 stream=false
 size_limit=0
 detect_3d=false
