@@ -1,0 +1,17 @@
+[gd_resource type="ArrayMesh" load_steps=2 format=2]
+
+[ext_resource path="res://Ego/Roadster2/Materials/RD_Lamp_White.tres" type="Material" id=1]
+
+[resource]
+surfaces/0 = {
+"aabb": AABB( -2.0255, 0.777758, 0.62, 1.00136e-05, 0.016, 0.12 ),
+"array_data": PoolByteArray( 203, 161, 1, 192, 46, 27, 71, 63, 82, 184, 30, 63, 129, 0, 0, 0, 0, 56, 0, 56, 203, 161, 1, 192, 46, 27, 71, 63, 164, 112, 61, 63, 129, 0, 0, 0, 0, 56, 0, 56, 203, 161, 1, 192, 194, 51, 75, 63, 164, 112, 61, 63, 129, 0, 0, 0, 0, 56, 0, 56, 203, 161, 1, 192, 194, 51, 75, 63, 82, 184, 30, 63, 129, 0, 0, 0, 0, 56, 0, 56 ),
+"array_index_data": PoolByteArray( 0, 0, 1, 0, 2, 0, 0, 0, 2, 0, 3, 0 ),
+"blend_shape_data": [  ],
+"format": 97555,
+"index_count": 6,
+"material": ExtResource( 1 ),
+"primitive": 4,
+"skeleton_aabb": [  ],
+"vertex_count": 4
+}
